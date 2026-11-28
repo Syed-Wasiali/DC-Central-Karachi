@@ -1268,6 +1268,29 @@
       </div>`;
   }
 
+  function ucCards(t) {
+    return `<div class="row g-4">${t.ucs.map(([n, name, loc, ch, vc]) => `<div class="col-md-6 col-lg-4"><article class="dept-card h-100 uc-card"><span class="uc-no">UC ${n}</span><h3>${name}</h3><ul class="org-contact">${ch ? `<li><i class="bi bi-person-badge"></i><span>Chairman:</span> ${ch}</li>` : ""}${vc ? `<li><i class="bi bi-person"></i><span>Vice Chairman:</span> ${vc}</li>` : ""}${loc ? `<li><i class="bi bi-geo-alt"></i><span>Office:</span> ${loc}</li>` : ""}</ul></article></div>`).join("")}</div>`;
+  }
+  function ucSection(key) {
+    const D = window.DC_DIR; if (!D || !D.towns) return "";
+    if (key === "deputy-commissioner") {
+      const total = D.towns.reduce((a, t) => a + t.ucs.length, 0);
+      return `        <section class="section muted-section" id="union-committees"><div class="container">
+            <div class="section-heading" data-aos="fade-up"><span class="section-kicker">Local Government</span><h2>Union Committees of District Central</h2><p>District Central has ${total} Union Committees across its five sub-divisions. Each UC is led by an elected Chairman and Vice Chairman. Choose a sub-division to see its UCs.</p></div>
+            <div class="uc-tabs" role="tablist">${D.towns.map((t, i) => `<button class="uc-tab${i ? "" : " on"}" type="button" role="tab" aria-selected="${i ? "false" : "true"}" data-uc="${t.slug}"><strong>${t.name}</strong><span>${t.ucs.length} UCs</span></button>`).join("")}</div>
+            ${D.towns.map((t, i) => `<div class="uc-panel" data-uc="${t.slug}"${i ? " hidden" : ""}>${ucCards(t)}<div class="quick-links justify-content-center mt-4"><a class="btn btn-primary-gradient" href="${t.ac}.html">Assistant Commissioner ${t.name}</a><a class="btn btn-outline-primary" href="uc-${t.slug}.html">${t.name} UCs page</a></div></div>`).join("")}
+            <p class="text-center mt-3"><a href="union-committees.html">All ${total} Union Committees in one list</a></p>
+          </div></section>
+`;
+    }
+    const t = D.towns.find((x) => x.ac === key); if (!t) return "";
+    return `        <section class="section" id="union-committees"><div class="container">
+            <div class="section-heading" data-aos="fade-up"><span class="section-kicker">Local Government</span><h2>Union Committees in ${t.name}</h2><p>The ${t.ucs.length} Union Committees of TMC ${t.name}, in this Assistant Commissioner's sub-division. Contact your UC for residence certificates, civil registration and neighbourhood issues.</p></div>
+            ${ucCards(t)}
+            <div class="quick-links justify-content-center mt-4"><a class="btn btn-outline-primary" href="uc-${t.slug}.html">${t.name} UCs page</a><a class="btn btn-outline-primary" href="${t.mukhtiarkar}.html">Mukhtiarkar ${t.name}</a><a class="btn btn-outline-primary" href="union-committees.html">All Union Committees</a></div>
+          </div></section>
+`;
+  }
   function officerMain(page) {
     const key = Object.keys(officerPages).find((item) => officerPages[item] === page);
     const content = officerContent[key] || {};
@@ -1347,7 +1370,7 @@ ${extra.announcements ? `        <section class="section">
             <div class="row g-4">${["Public facilitation counters remain available during office hours.", "Complaint follow-up is handled through the Complaint Cell and Control Room.", "Applicants should verify required documents before visiting service counters."].map((notice) => `<div class="col-md-4" data-aos="fade-up"><article class="news-card"><div class="news-img placeholder-image"><i class="bi bi-newspaper"></i></div><div><h3>Public Notice</h3><p>${notice}</p><a href="news.html">Read More</a></div></article></div>`).join("")}</div>
           </div>
         </section>` : ""}
-        <section class="section muted-section" id="faq"><div class="container"><div class="section-heading" data-aos="fade-up"><span class="section-kicker">Citizen Support</span><h2>Frequently Asked Questions</h2></div>${faq("officerFaq", extra.office)}</div></section>
+${ucSection(key)}        <section class="section muted-section" id="faq"><div class="container"><div class="section-heading" data-aos="fade-up"><span class="section-kicker">Citizen Support</span><h2>Frequently Asked Questions</h2></div>${faq("officerFaq", extra.office)}</div></section>
         ${sharedSupport()}
       </main>${siteFooter()}${lightbox()}`;
   }
@@ -1446,3 +1469,10 @@ ${extra.announcements ? `        <section class="section">
 
     if (window.AOS) AOS.refreshHard();
   });
+
+document.addEventListener("click", (e) => {
+  const b = e.target.closest(".uc-tab"); if (!b) return;
+  const box = b.closest(".container");
+  box.querySelectorAll(".uc-tab").forEach((x) => { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-selected", on); });
+  box.querySelectorAll(".uc-panel").forEach((p) => (p.hidden = p.dataset.uc !== b.dataset.uc));
+});
