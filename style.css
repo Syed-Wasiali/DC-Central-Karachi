@@ -1751,3 +1751,18 @@ input[type="checkbox"], input[type="radio"] {
 .home-law-press{display:grid;grid-template-columns:1fr 2fr;gap:28px;align-items:center;margin-top:3rem;padding-top:2.5rem;border-top:1px solid #e1ebe5}
 .home-law-press h3{font-weight:800;color:var(--primary,#0b5d3b);margin:6px 0 10px}.home-law-press p{color:#4b5a52}
 @media(max-width:991px){.home-law-press{grid-template-columns:1fr}}
+/* ---- One continuous cinematic shot from Citizen Services to District Gallery ---- */
+.cine-band>.section,.cine-band>.numbers-band{background:transparent!important}
+.cine-band .cine-services{padding:6rem 0}
+.cine-band .numbers-band{padding:4.5rem 0}
+.cine-band .numbers-band::before{display:none}
+.cine-band .section-heading h2,.cine-band h2{color:#fff}
+.cine-band .section-heading p,.cine-band .home-law p,.cine-band .home-law-press p{color:rgba(255,255,255,.86)}
+.cine-band .section-kicker{color:#f2c94c!important}
+.cine-band .home-law h2,.cine-band .home-law-press h3{color:#fff}
+.cine-band .home-law-press{border-top-color:rgba(255,255,255,.2)}
+.cine-band .home-law .btn-outline-primary,.cine-band .home-law-press .btn-outline-primary,.cine-band #gallery .btn-outline-primary{color:#fff;border-color:rgba(255,255,255,.75);background:transparent}
+.cine-band .home-law .btn-outline-primary:hover,.cine-band .home-law-press .btn-outline-primary:hover,.cine-band #gallery .btn-outline-primary:hover{background:rgba(255,255,255,.15);color:#fff}
+.cine-band #homeNews .text-muted{color:rgba(255,255,255,.75)!important}
+.cine-band .notice-board h2{color:inherit}
+.cine-band .initiative-card h3,.cine-band .notice-board h2{color:var(--primary,#0b5d3b)}
