@@ -1744,3 +1744,10 @@ input[type="checkbox"], input[type="radio"] {
 .law-g.g10{grid-column:span 2;grid-row:span 2}
 .law-g.g10{grid-column:span 2;grid-row:span 1}.law-g.g5{grid-column:span 2}
 .law-g.g8{grid-column:span 2}
+/* Directory dropdown: the white box always wraps its three columns */
+.dropdown-menu:has(> .dir-menu){width:max-content!important;min-width:0!important;max-width:calc(100vw - 24px)!important}
+.dir-menu{width:auto!important;column-gap:1.75rem!important}
+@media(min-width:992px){.nav-item.position-static>.dropdown-menu:has(> .dir-menu){left:auto!important;right:12px!important;transform:none!important}}
+.home-law-press{display:grid;grid-template-columns:1fr 2fr;gap:28px;align-items:center;margin-top:3rem;padding-top:2.5rem;border-top:1px solid #e1ebe5}
+.home-law-press h3{font-weight:800;color:var(--primary,#0b5d3b);margin:6px 0 10px}.home-law-press p{color:#4b5a52}
+@media(max-width:991px){.home-law-press{grid-template-columns:1fr}}
