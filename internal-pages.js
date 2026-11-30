@@ -216,7 +216,7 @@
 
   const officerExtraMore = {
     "mukhtiarkar-liaquatabad": {
-      "photo": null,
+      "photo": "Abdul Hafeez Narejo.jpg",
       "office": "the Mukhtiarkar office Liaquatabad",
       "roleText": [
         "Maintains the record of rights and land records for Liaquatabad.",
@@ -256,7 +256,7 @@
       ]
     },
     "mukhtiarkar-nazimabad": {
-      "photo": null,
+      "photo": "Saeed Ahmed Kohaao.jpg",
       "office": "the Mukhtiarkar office Nazimabad",
       "roleText": [
         "Maintains the record of rights and land records for Nazimabad.",
@@ -316,7 +316,7 @@
       ]
     },
     "superintendent-revenue": {
-      "photo": null,
+      "photo": "Kailash Maheshwari.jpg",
       "office": "the office of the Superintendent",
       "roleText": [
         "Supervises the day-to-day work of office staff.",
