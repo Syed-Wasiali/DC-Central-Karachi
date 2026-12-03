@@ -1,7 +1,7 @@
 /* Official price lists notified by the Commissioner Karachi (Bureau of Supply & Prices).
    Source: https://www.facebook.com/profile.php?id=100064389264299 – updated automatically. */
 window.DC_PRICES = {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "source": "https://www.facebook.com/profile.php?id=100064389264299",
  "lists": [
   {
@@ -27,6 +27,14 @@ window.DC_PRICES = {
    "date": "2026-12-02",
    "standing": false,
    "image": "images/prices/chicken.jpg"
+  },
+  {
+   "key": "meat",
+   "title": "Meat (Beef / Mutton)",
+   "desc": "Beef, beef without bone and mutton rates per kg",
+   "date": null,
+   "standing": true,
+   "image": "images/prices/meat.jpg"
   },
   {
    "key": "atta",
