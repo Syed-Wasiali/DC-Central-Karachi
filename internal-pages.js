@@ -276,7 +276,7 @@
       ]
     },
     "mukhtiarkar-north-nazimabad": {
-      "photo": "Karar Hussain.jpg",
+      "photo": "karrar Hussain.PNG",
       "office": "the Mukhtiarkar office North Nazimabad",
       "roleText": [
         "Maintains the record of rights and land records for North Nazimabad.",
