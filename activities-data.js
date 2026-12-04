@@ -2,6 +2,31 @@
 window.DC_ACTIVITIES = {
  "ac-1": [
   [
+   "Court-ordered removal of hard encroachment, B-1 Area",
+   "On the orders of the honourable court, hard encroachment removed at B-1 Area, Ibrahim Bakery Street.",
+   "Dec 2026",
+   [
+    "ac-1/g01-1.jpg",
+    "ac-1/g01-2.jpg",
+    "ac-1/g01-3.jpg",
+    "ac-1/g01-4.jpg",
+    "ac-1/g01-5.jpg",
+    "ac-1/g01-6.jpg",
+    "ac-1/g01-7.jpg",
+    "ac-1/g01-8.jpg"
+   ]
+  ],
+  [
+   "Anti-encroachment operation at Dak Khana",
+   "Anti-encroachment operation conducted by MC Liaquatabad at Dak Khana.",
+   "Dec 2026",
+   [
+    "ac-1/g02-1.jpg",
+    "ac-1/g02-2.jpg",
+    "ac-1/g02-3.jpg"
+   ]
+  ],
+  [
    "Encroachment operation",
    "Stalls, carts and cabins removed from roads and footpaths in Liaquatabad.",
    "2026",
@@ -132,6 +157,63 @@ window.DC_ACTIVITIES = {
  ],
  "ac-2": [
   [
+   "Soft anti-encroachment at Karimabad",
+   "Soft anti-encroachment at Karimabad.",
+   "Dec 2026",
+   [
+    "ac-2/g01-1.jpg",
+    "ac-2/g01-2.jpg",
+    "ac-2/g01-3.jpg",
+    "ac-2/g01-4.jpg"
+   ]
+  ],
+  [
+   "Midnight anti-encroachment operations with MC Gulberg",
+   "MC Gulberg led midnight anti-encroachment operations at Gulberg Chowrangi to Cafe Piyala, Karimabad and Shahrah-e-Pakistan.",
+   "Dec 2026",
+   [
+    "ac-2/g02-1.jpg",
+    "ac-2/g02-2.jpg",
+    "ac-2/g02-3.jpg",
+    "ac-2/g02-4.jpg",
+    "ac-2/g02-5.jpg",
+    "ac-2/g02-6.jpg"
+   ]
+  ],
+  [
+   "Anti-encroachment at Karimabad Chowrangi",
+   "Soft anti-encroachment operation carried out at Karimabad Chowrangi to ensure smooth traffic flow and prevent obstruction on the main thoroughfare.",
+   "Dec 2026",
+   [
+    "ac-2/g03-1.jpg",
+    "ac-2/g03-2.jpg",
+    "ac-2/g03-3.jpg",
+    "ac-2/g03-4.jpg"
+   ]
+  ],
+  [
+   "Smooth flow of traffic at Karimabad",
+   "Ensuring smooth flow of traffic at Karimabad.",
+   "Dec 2026",
+   [
+    "ac-2/g04-1.jpg",
+    "ac-2/g04-2.jpg"
+   ]
+  ],
+  [
+   "Polio campaign review meeting",
+   "A meeting with polio workers to review preparations for the upcoming polio campaign, discuss the challenges faced by field teams, and ensure comprehensive arrangements for its smooth and successful execution.",
+   "Dec 2026",
+   [
+    "ac-2/g05-1.jpg",
+    "ac-2/g05-2.jpg",
+    "ac-2/g05-3.jpg",
+    "ac-2/g05-4.jpg",
+    "ac-2/g05-5.jpg",
+    "ac-2/g05-6.jpg"
+   ]
+  ],
+  [
    "Soft encroachments removed, Samanabad",
    "Stalls and carts removed from roads and footpaths in Samanabad, Gulberg.",
    "Dec 2026",
@@ -156,6 +238,51 @@ window.DC_ACTIVITIES = {
   ]
  ],
  "ac-4": [
+  [
+   "Price checking",
+   "Price checking continues in SD North Nazimabad.",
+   "Dec 2026",
+   [
+    "ac-4/g01-1.jpg",
+    "ac-4/g01-2.jpg",
+    "ac-4/g01-3.jpg",
+    "ac-4/g01-4.jpg",
+    "ac-4/g01-5.jpg"
+   ]
+  ],
+  [
+   "Soft anti-encroachment at Hyderi and Nagina Market",
+   "Soft anti-encroachment drive carried out by AC North Nazimabad at Hyderi Market and Nagina Market.",
+   "Dec 2026",
+   [
+    "ac-4/g02-1.jpg",
+    "ac-4/g02-2.jpg"
+   ]
+  ],
+  [
+   "Visit to Mustafabad Dispensary",
+   "AC North Nazimabad visited Mustafabad Dispensary, SD North Nazimabad.",
+   "Dec 2026",
+   [
+    "ac-4/g03-1.jpg",
+    "ac-4/g03-2.jpg",
+    "ac-4/g03-3.jpg",
+    "ac-4/g03-4.jpg",
+    "ac-4/g03-5.jpg"
+   ]
+  ],
+  [
+   "Visit to Karachi Elementary School, Block M",
+   "AC North Nazimabad visited Karachi Elementary School, Block M.",
+   "Dec 2026",
+   [
+    "ac-4/g04-1.jpg",
+    "ac-4/g04-2.jpg",
+    "ac-4/g04-3.jpg",
+    "ac-4/g04-4.jpg",
+    "ac-4/g04-5.jpg"
+   ]
+  ],
   [
    "Price checking",
    "Grocery, vegetable and poultry shops checked against the official price list.",
@@ -243,6 +370,35 @@ window.DC_ACTIVITIES = {
   ]
  ],
  "ac-5": [
+  [
+   "Visit to Blessing Flour Mill",
+   "Visited Blessing Flour Mill and auctioned flour at the notified rates.",
+   "Dec 2026",
+   [
+    "ac-5/g01-1.jpg",
+    "ac-5/g01-2.jpg",
+    "ac-5/g01-3.jpg",
+    "ac-5/g01-4.jpg",
+    "ac-5/g01-5.jpg",
+    "ac-5/g01-6.jpg",
+    "ac-5/g01-7.jpg"
+   ]
+  ],
+  [
+   "Anti-encroachment drive",
+   "Carried out an anti-encroachment drive.",
+   "Dec 2026",
+   [
+    "ac-5/g02-1.jpg",
+    "ac-5/g02-2.jpg",
+    "ac-5/g02-3.jpg",
+    "ac-5/g02-4.jpg",
+    "ac-5/g02-5.jpg",
+    "ac-5/g02-6.jpg",
+    "ac-5/g02-7.jpg",
+    "ac-5/g02-8.jpg"
+   ]
+  ],
   [
    "Model Roads: storm drain repair",
    "Broken storm drains on the model roads repaired at night to avoid traffic.",
@@ -349,6 +505,50 @@ window.DC_ACTIVITIES = {
     "mukhtiarkar-liaquatabad/a05-1.jpg",
     "mukhtiarkar-liaquatabad/a05-2.jpg",
     "mukhtiarkar-liaquatabad/a05-3.jpg"
+   ]
+  ]
+ ],
+ "adc-2": [
+  [
+   "Meeting with retailer associations on atta prices",
+   "Meeting was conducted with retailer association for maintaining prices of atta in market.",
+   "Dec 2026",
+   [
+    "adc-2/g01-1.jpg",
+    "adc-2/g01-2.jpg"
+   ]
+  ],
+  [
+   "Price control meeting with retailer associations",
+   "Meeting was conducted with different retailer associations for price control of essential commodities.",
+   "Dec 2026",
+   [
+    "adc-2/g02-1.jpg",
+    "adc-2/g02-2.jpg"
+   ]
+  ],
+  [
+   "Interviews for polio team official",
+   "Interviews were conducted to hire a polio team official.",
+   "Dec 2026",
+   [
+    "adc-2/g03-1.jpg"
+   ]
+  ]
+ ],
+ "ac-3": [
+  [
+   "Anti-encroachment drive, Metric Board Office to Adeeb Rizvi Road",
+   "An anti-encroachment drive was conducted from Metric Board Office to Adeeb Rizvi Road. 8 thellas, 12 batteries, 10 weighing scales and other items were confiscated, and a premises used as parking for about 35 thellas was sealed. Confiscated fruit was handed over to Saylani for distribution. Three people were arrested and an FIR was lodged at Police Station Paposh.",
+   "Dec 2026",
+   [
+    "ac-3/g01-1.jpg",
+    "ac-3/g01-2.jpg",
+    "ac-3/g01-3.jpg",
+    "ac-3/g01-4.jpg",
+    "ac-3/g01-5.jpg",
+    "ac-3/g01-6.jpg",
+    "ac-3/g01-7.jpg"
    ]
   ]
  ]
