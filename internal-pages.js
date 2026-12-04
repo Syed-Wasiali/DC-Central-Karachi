@@ -111,7 +111,7 @@
           "general-branch.html"
       ],
       [
-          "bi-scale",
+          "bi-bank2",
           "Judicial Branch",
           "In-charge: Mr. Naseem. The Judicial Branch handles law-and-order matters and issues NOCs, licences and declarations within District Central, including NOCs for petrol pumps, CNG stations, public gatherings and marriage functions, and petroleum, fireworks and hotel licences.",
           "judicial-branch.html"
@@ -667,7 +667,7 @@
     "judicial": {
       "file": "judicial-branch.html",
       "title": "Judicial Branch",
-      "icon": "bi-scale",
+      "icon": "bi-bank2",
       "incharge": "Mr. Naseem",
       "reports": "ADC-II",
       "scope": "Law and order, NOCs, licences and declarations.",
@@ -1110,8 +1110,8 @@
           <div class="container-fluid px-lg-5">
             <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
               <div class="d-flex flex-wrap align-items-center gap-3">
-                <span><i class="bi bi-shield-check"></i> Government of Sindh</span>
-                <span class="d-none d-md-inline"><i class="bi bi-patch-check"></i> Official Government Website</span>
+                <a class="gov-site-link" href="https://www.sindh.gov.pk" target="_blank" rel="noopener"><i class="bi bi-shield-check"></i> Government of Sindh</a>
+                <a class="d-none d-md-inline gov-site-link" href="https://www.sindh.gov.pk" target="_blank" rel="noopener"><i class="bi bi-patch-check"></i> Official Government Website</a>
               </div>
               <div class="d-flex flex-wrap align-items-center gap-3">
                 <span><i class="bi bi-clock"></i> Mon-Fri 9:00 AM - 5:00 PM</span>
@@ -1205,7 +1205,7 @@
             <div class="col-6 col-lg-2"><h3>Officers</h3><a href="deputy-commissioner.html">Deputy Commissioner</a><a href="adc-1.html">ADC-I</a><a href="adc-2.html">ADC-II</a><a href="ac-1.html">Assistant Commissioners</a></div>
             <div class="col-6 col-lg-2"><h3>Important</h3><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-use.html">Terms of Use</a> <a href="sitemap.html">Sitemap</a><a href="complaint-registration.html">Complaint</a><a href="#contact-card">Contact</a></div>
           </div>
-          <div class="footer-bottom"><span>Copyright 2026 District Central Karachi. All rights reserved.</span><span class="footer-gov-mark"><img src="images/sindh-govt-logo.png" alt="Government of Sindh"> Official Government Website</span></div>
+          <div class="footer-bottom"><span>Copyright 2026 District Central Karachi. All rights reserved.</span><a class="footer-gov-mark" href="https://www.sindh.gov.pk" target="_blank" rel="noopener"><img src="images/sindh-govt-logo.png" alt="Government of Sindh"> Official Government Website</a></div>
         </div>
       </footer>
       <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>`;

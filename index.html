@@ -48,8 +48,8 @@
       <div class="container-fluid px-lg-5">
         <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
           <div class="d-flex flex-wrap align-items-center gap-3">
-            <span><i class="bi bi-shield-check"></i> Government of Sindh</span>
-            <span class="d-none d-md-inline"><i class="bi bi-patch-check"></i> Official Government Website</span>
+            <a class="gov-site-link" href="https://www.sindh.gov.pk" target="_blank" rel="noopener"><i class="bi bi-shield-check"></i> Government of Sindh</a>
+            <a class="d-none d-md-inline gov-site-link" href="https://www.sindh.gov.pk" target="_blank" rel="noopener"><i class="bi bi-patch-check"></i> Official Government Website</a>
           </div>
           <div class="d-flex flex-wrap align-items-center gap-3">
             <span><i class="bi bi-clock"></i> Mon-Fri 9:00 AM - 5:00 PM</span>
@@ -252,7 +252,7 @@
           <center>
             <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
               <article class="profile-card large-card">
-                <div class="profile-img placeholder-image"><img src="images/SYED HASSAN NAQVI COMMISSIONER KARACHI.jpg" height="100%"></div>
+                <div class="profile-img placeholder-image"><img src="images/SYED HASSAN NAQVI COMMISSIONER KARACHI.jpg" alt="Syed Hassan Naqvi, Commissioner Karachi" style="width:100%;height:100%;object-fit:cover;object-position:center 30%"></div>
                 <div>
                   <!-- Content sourced from:
                        content/DC OFFICE CONTENT.docx
@@ -911,67 +911,83 @@
             </div>
           </div>
 
-          <form class="complaint-form-card">
+          <form class="complaint-form-card" id="homeComplaintForm" novalidate>
             <div class="form-title">
               <i class="bi bi-chat-left-text"></i>
               <div>
                 <h3>Submit Your Complaint</h3>
-                <p>Please complete the form below. Our team will review your complaint and respond as soon as possible.
-                </p>
+                <p>Please complete the form below. Fields marked * are required. You will get a reference number to track your complaint.</p>
               </div>
             </div>
             <div class="row g-3">
               <div class="col-md-6">
                 <div class="form-floating">
-                  <input type="text" class="form-control" id="fullName" placeholder="Full Name">
-                  <label for="fullName">Full Name</label>
+                  <input type="text" class="form-control" id="hfName" name="name" placeholder="Full Name" maxlength="120" autocomplete="name">
+                  <label for="hfName">Full Name *</label>
                 </div>
+                <div class="hf-err" data-err="hfName"></div>
               </div>
               <div class="col-md-6">
                 <div class="form-floating">
-                  <input type="text" class="form-control" id="cnicNumber" placeholder="CNIC Number">
-                  <label for="cnicNumber">CNIC Number</label>
+                  <input type="text" class="form-control" id="hfCnic" name="cnic" placeholder="CNIC" inputmode="numeric" maxlength="15" autocomplete="off">
+                  <label for="hfCnic">CNIC Number * (42101-1234567-1)</label>
                 </div>
+                <div class="hf-err" data-err="hfCnic"></div>
               </div>
               <div class="col-md-6">
                 <div class="form-floating">
-                  <input type="tel" class="form-control" id="mobileNumber" placeholder="Mobile Number">
-                  <label for="mobileNumber">Mobile Number</label>
+                  <input type="tel" class="form-control" id="hfPhone" name="phone" placeholder="Mobile" inputmode="numeric" maxlength="12" autocomplete="tel">
+                  <label for="hfPhone">Mobile Number * (0300-1234567)</label>
                 </div>
+                <div class="hf-err" data-err="hfPhone"></div>
               </div>
               <div class="col-md-6">
                 <div class="form-floating">
-                  <input type="email" class="form-control" id="emailAddress" placeholder="Email Address">
-                  <label for="emailAddress">Email Address</label>
+                  <input type="email" class="form-control" id="hfEmail" name="email" placeholder="Email" maxlength="190" autocomplete="email">
+                  <label for="hfEmail">Email Address (optional)</label>
                 </div>
+                <div class="hf-err" data-err="hfEmail"></div>
               </div>
-
+              <div class="col-md-6">
+                <div class="form-floating">
+                  <select class="form-select" id="hfSub" name="subdivision"><option value="">Choose…</option><option>Gulberg</option><option>Liaquatabad</option><option>Nazimabad</option><option>New Karachi</option><option>North Nazimabad</option><option>Not sure</option></select>
+                  <label for="hfSub">Sub-division *</label>
+                </div>
+                <div class="hf-err" data-err="hfSub"></div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-floating">
+                  <input type="text" class="form-control" id="hfAddress" name="address" placeholder="Location" maxlength="300">
+                  <label for="hfAddress">Location / Address *</label>
+                </div>
+                <div class="hf-err" data-err="hfAddress"></div>
+              </div>
               <div class="col-12">
                 <div class="form-floating">
-                  <input type="text" class="form-control" id="complaintSubject" placeholder="Subject">
-                  <label for="complaintSubject">Subject</label>
+                  <input type="text" class="form-control" id="hfTitle" name="title" placeholder="Subject" maxlength="160">
+                  <label for="hfTitle">Subject *</label>
                 </div>
+                <div class="hf-err" data-err="hfTitle"></div>
               </div>
               <div class="col-12">
                 <div class="form-floating">
-                  <textarea class="form-control" id="complaintDetails" placeholder="Complaint Details"></textarea>
-                  <label for="complaintDetails">Complaint Details</label>
+                  <textarea class="form-control" id="hfDesc" name="description" placeholder="Details" maxlength="5000" style="height:130px"></textarea>
+                  <label for="hfDesc">Complaint Details *</label>
                 </div>
+                <div class="hf-err" data-err="hfDesc"></div>
               </div>
-
               <div class="col-12">
                 <div class="form-check">
-                  <input class="form-check-input" type="checkbox" value="" id="accuracyConfirm">
-                  <label class="form-check-label" for="accuracyConfirm">
-                    I confirm that the information provided is accurate.
-                  </label>
+                  <input class="form-check-input" type="checkbox" value="1" id="hfConsent" name="consent">
+                  <label class="form-check-label" for="hfConsent">I confirm that the information provided is accurate. *</label>
                 </div>
+                <div class="hf-err" data-err="hfConsent"></div>
               </div>
+              <input type="text" name="website" class="cf-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <input type="hidden" name="category" value="other">
+              <div class="col-12"><div class="hf-msg" aria-live="polite"></div></div>
               <div class="col-12">
-
-              </div>
-              <div class="col-12">
-                <button type="submit" class="btn btn-primary-gradient complaint-submit-btn">Submit Complaint</button>
+                <button type="submit" class="btn btn-primary-gradient complaint-submit-btn"><i class="bi bi-send"></i> Submit Complaint</button>
               </div>
             </div>
           </form>
@@ -1011,7 +1027,7 @@
 
 
         <span>Copyright 2026 District Central Karachi. All rights reserved.</span>
-        <span class="footer-gov-mark"><img src="images/sindh-govt-logo.png" alt="Government of Sindh"> Official Government Website</span>
+        <a class="footer-gov-mark" href="https://www.sindh.gov.pk" target="_blank" rel="noopener"><img src="images/sindh-govt-logo.png" alt="Government of Sindh"> Official Government Website</a>
       </div>
     </div>
   </footer>
@@ -1020,6 +1036,7 @@
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script src="news-data.js"></script>
   <script src="news.js"></script>
+  <script src="complaint-config.js"></script>
   <script src="script.js"></script>
 </body>
 

@@ -30,9 +30,9 @@
         <div class="col-12"><label class="form-label">Photos or documents (up to 3, 5 MB each)</label><input class="form-control" type="file" name="photos[]" accept="image/jpeg,image/png,image/webp,application/pdf" multiple><div class="cf-err" data-err="photos"></div></div></div></div>
       <div class="cf-step"><h3><span>3</span> Your details</h3>
         <div class="row g-3"><div class="col-md-6"><label class="form-label">Full name *</label><input class="form-control" name="name" maxlength="120" autocomplete="name"><div class="cf-err" data-err="name"></div></div>
-        <div class="col-md-6"><label class="form-label">Mobile number *</label><input class="form-control" name="phone" inputmode="tel" maxlength="14" placeholder="03XXXXXXXXX" autocomplete="tel"><div class="cf-err" data-err="phone"></div></div>
+        <div class="col-md-6"><label class="form-label">Mobile number *</label><input class="form-control" name="phone" inputmode="numeric" maxlength="12" placeholder="0300-1234567" autocomplete="tel" maxlength="11"><div class="cf-err" data-err="phone"></div></div>
         <div class="col-md-6"><label class="form-label">Email</label><input class="form-control" type="email" name="email" maxlength="190" placeholder="To receive updates by email" autocomplete="email"><div class="cf-err" data-err="email"></div></div>
-        <div class="col-md-6"><label class="form-label">CNIC</label><input class="form-control" name="cnic" maxlength="15" placeholder="42101-1234567-1"><div class="cf-err" data-err="cnic"></div></div>
+        <div class="col-md-6"><label class="form-label">CNIC *</label><input class="form-control" name="cnic" inputmode="numeric" maxlength="15" placeholder="42101-1234567-1"><div class="cf-err" data-err="cnic"></div></div>
         <div class="col-12"><label class="form-label d-block">How should we contact you?</label>${[["call", "Phone call"], ["whatsapp", "WhatsApp"], ["sms", "SMS"], ["email", "Email"]].map(([v, l], i) => `<label class="cf-pill"><input type="radio" name="contact_pref" value="${v}"${i ? "" : " checked"}> ${l}</label>`).join("")}</div>
         <div class="col-12"><label class="cf-consent"><input type="checkbox" name="consent" value="1"> I confirm the information is true. I understand that false complaints may lead to action under the law, and that my details will be shared only with the office handling the complaint.</label><div class="cf-err" data-err="consent"></div></div></div></div>
       <input type="text" name="website" tabindex="-1" autocomplete="off" class="cf-hp" aria-hidden="true">
@@ -43,7 +43,7 @@
 
   window.trackFormSection = function () {
     return `<section class="section" id="track-online"><div class="container"><div class="section-heading"><span class="section-kicker">Track Online</span><h2>Check Your Complaint Status</h2><p>Enter the reference number you received (for example DCC-26-00012) and the mobile number you gave.</p></div>
-    <div class="row justify-content-center"><div class="col-lg-8"><form class="cf tf" novalidate><div class="row g-3 align-items-end"><div class="col-md-5"><label class="form-label">Reference number</label><input class="form-control" name="ref" placeholder="DCC-26-00012"></div><div class="col-md-4"><label class="form-label">Mobile number</label><input class="form-control" name="phone" inputmode="tel" placeholder="03XXXXXXXXX"></div><div class="col-md-3"><button class="btn btn-primary-gradient w-100" type="submit"><i class="bi bi-search"></i> Track</button></div></div><div class="cf-msg"></div><div class="tf-result"></div></form></div></div></div></section>`;
+    <div class="row justify-content-center"><div class="col-lg-8"><form class="cf tf" novalidate><div class="row g-3 align-items-end"><div class="col-md-5"><label class="form-label">Reference number</label><input class="form-control" name="ref" placeholder="DCC-26-00012"></div><div class="col-md-4"><label class="form-label">Mobile number</label><input class="form-control" name="phone" inputmode="numeric" maxlength="12" placeholder="0300-1234567"></div><div class="col-md-3"><button class="btn btn-primary-gradient w-100" type="submit"><i class="bi bi-search"></i> Track</button></div></div><div class="cf-msg"></div><div class="tf-result"></div></form></div></div></div></section>`;
   };
 
   const fmt = (d) => { const x = new Date(String(d).replace(" ", "T")); return isNaN(x) ? d : x.toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "numeric", minute: "2-digit" }); };
@@ -51,8 +51,30 @@
   function initComplaint(form) {
     const sub = form.subdivision, uc = form.uc, desc = form.description, sug = form.querySelector(".cf-suggest"), msg = form.querySelector(".cf-msg");
     sub.addEventListener("change", () => (uc.innerHTML = ucOptions(sub.value)));
-    const clearErr = (e) => { const n = (e.target.name || "").replace("[]", ""); const el = form.querySelector(`[data-err="${n === "photos" ? "photos" : n}"]`); if (el) el.textContent = ""; if (!form.querySelector(".cf-err:not(:empty)")) msg.innerHTML = ""; };
+    const clearErr = (e) => { const n = (e.target.name || "").replace("[]", ""); e.target.classList && e.target.classList.remove("is-invalid"); const el = form.querySelector(`[data-err="${n === "photos" ? "photos" : n}"]`); if (el) el.textContent = ""; if (!form.querySelector(".cf-err:not(:empty)")) msg.innerHTML = ""; };
     form.addEventListener("input", clearErr); form.addEventListener("change", clearErr);
+    const digitsOnly = (el, max, fmt) => el.addEventListener("input", () => { let d = el.value.replace(/\D/g, "").slice(0, max); if (fmt) d = fmt(d); el.value = d; });
+    digitsOnly(form.cnic, 13, (d) => d.length > 12 ? `${d.slice(0, 5)}-${d.slice(5, 12)}-${d.slice(12)}` : d.length > 5 ? `${d.slice(0, 5)}-${d.slice(5)}` : d);
+    digitsOnly(form.phone, 11);
+    form.cnic.setAttribute("inputmode", "numeric"); form.phone.setAttribute("inputmode", "numeric");
+    const validate = () => {
+      const e = {}, v = (n) => (form[n].value || "").trim();
+      if (!form.querySelector('input[name="category"]:checked')) e.category = "Choose what the complaint is about.";
+      if (v("description").length < 15) e.description = "Please describe the problem (at least 15 characters).";
+      if (!v("subdivision")) e.subdivision = "Choose your sub-division.";
+      if (v("address").length < 5) e.address = "Please give the street, block or landmark.";
+      if (v("name").length < 3) e.name = "Please enter your full name.";
+      if (!/^03\d{9}$/.test(v("phone"))) e.phone = "Enter an 11-digit mobile number starting with 03, e.g. 03001234567.";
+      if (v("email") && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v("email"))) e.email = "Email address is not valid.";
+      if (v("cnic") && !/^\d{5}-\d{7}-\d$/.test(v("cnic"))) e.cnic = "CNIC must be 13 digits, e.g. 42101-1234567-1.";
+      const files = form.querySelector('input[type="file"]').files;
+      if (files.length > 3) e.photos = "You can attach up to 3 files.";
+      else if ([...files].some((f) => f.size > 5 * 1048576)) e.photos = "Each file must be under 5 MB.";
+      if (!form.consent.checked) e.consent = "Please confirm the information is correct.";
+      for (const [k, m] of Object.entries(e)) { const el = form.querySelector(`[data-err="${k}"]`); if (el) el.textContent = m; }
+      form.querySelectorAll(".form-control,.form-select").forEach((c) => c.classList.toggle("is-invalid", !!e[(c.name || "").replace("[]", "")]));
+      return !Object.keys(e).length;
+    };
     const suggest = () => {
       const c = classify((form.title.value || "") + " " + desc.value); const chosen = form.querySelector('input[name="category"]:checked');
       if (c && (!chosen || chosen.value !== c.key)) { sug.hidden = false; sug.innerHTML = `<i class="bi bi-lightbulb"></i> This sounds like <strong>${esc(c.label)}</strong>. <button type="button" class="btn btn-sm btn-outline-primary">Use this category</button>`; sug.querySelector("button").onclick = () => { form.querySelector(`input[name="category"][value="${c.key}"]`).checked = true; sug.hidden = true; }; }
@@ -61,6 +83,21 @@
     desc.addEventListener("input", suggest); form.title.addEventListener("input", suggest); form.addEventListener("change", (e) => e.target.name === "category" && suggest());
     form.addEventListener("submit", async (e) => {
       e.preventDefault(); form.querySelectorAll(".cf-err").forEach((x) => (x.textContent = "")); msg.innerHTML = "";
+      if (!validate()) { msg.innerHTML = '<div class="cf-alert">Please correct the highlighted fields.</div>'; form.querySelector(".cf-err:not(:empty)")?.closest(".cf-step")?.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+      const v = (n) => (form.elements[n] ? String(form.elements[n].value || "").trim() : "");
+      const errs = {};
+      if (!form.querySelector('input[name="category"]:checked')) errs.category = "Choose what the complaint is about.";
+      if (v("description").length < 15) errs.description = "Please describe the problem (at least 15 characters).";
+      if (!v("subdivision")) errs.subdivision = "Choose your sub-division.";
+      if (v("address").length < 5) errs.address = "Enter the street, block or a nearby landmark.";
+      if (v("name").length < 3) errs.name = "Please enter your full name.";
+      if (!/^03\d{2}-\d{7}$/.test(v("phone"))) errs.phone = "Enter an 11-digit mobile number starting with 03, e.g. 0300-1234567.";
+      if (!/^\d{5}-\d{7}-\d$/.test(v("cnic"))) errs.cnic = "Enter your 13-digit CNIC, e.g. 42101-1234567-1.";
+      if (v("email") && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v("email"))) errs.email = "Enter a valid email address, or leave it empty.";
+      if (!form.elements.consent.checked) errs.consent = "Please confirm the information is true.";
+      const files = form.elements["photos[]"] ? [...form.elements["photos[]"].files] : [];
+      if (files.length > 3) errs.photos = "You can attach up to 3 files."; else if (files.some((f) => f.size > 5 * 1048576)) errs.photos = "Each file must be under 5 MB.";
+      if (Object.keys(errs).length) { for (const [k, t] of Object.entries(errs)) { const el = form.querySelector(`[data-err="${k}"]`); if (el) el.textContent = t; } msg.innerHTML = `<div class="cf-alert">Please correct the ${Object.keys(errs).length} highlighted field${Object.keys(errs).length > 1 ? "s" : ""}.</div>`; form.querySelector(".cf-err:not(:empty)")?.closest(".cf-step")?.scrollIntoView({ behavior: "smooth" }); return; }
       if (!API) { msg.innerHTML = OFFLINE; return; }
       const btn = form.querySelector('button[type="submit"]'); btn.disabled = true; btn.innerHTML = '<span class="spinner-border spinner-border-sm"></span> Sending…';
       try {

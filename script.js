@@ -326,3 +326,52 @@ document.addEventListener("click", function (event) {
   const item = (n) => `<a href="${n.link || "news.html#newsroom"}"><b>${n.d}</b> ${n.title}</a>`;
   bar.querySelector(".nr-ticker-move").innerHTML = N.map(item).join("") + N.map(item).join("");
 })();
+
+/* ---- Input masks for CNIC and mobile on every complaint form ---- */
+(function () {
+  const fmtCnic = (v) => { const d = v.replace(/\D/g, "").slice(0, 13); return d.length > 12 ? `${d.slice(0, 5)}-${d.slice(5, 12)}-${d.slice(12)}` : d.length > 5 ? `${d.slice(0, 5)}-${d.slice(5)}` : d; };
+  const fmtPhone = (v) => { const d = v.replace(/\D/g, "").slice(0, 11); return d.length > 4 ? `${d.slice(0, 4)}-${d.slice(4)}` : d; };
+  window.DC_MASK = { fmtCnic, fmtPhone };
+  document.addEventListener("input", (e) => {
+    const el = e.target; if (!(el instanceof HTMLInputElement)) return;
+    if (el.name === "cnic") el.value = fmtCnic(el.value);
+    else if (el.name === "phone") el.value = fmtPhone(el.value);
+  });
+  document.addEventListener("keypress", (e) => {
+    const el = e.target; if (!(el instanceof HTMLInputElement) || !["cnic", "phone"].includes(el.name)) return;
+    if (e.key.length === 1 && !/[0-9]/.test(e.key)) e.preventDefault();
+  });
+})();
+
+/* ---- Home page complaint form: full validation, no page reload ---- */
+(function () {
+  const form = document.getElementById("homeComplaintForm"); if (!form) return;
+  const msg = form.querySelector(".hf-msg"), API = (window.DC_COMPLAINT_API || "").replace(/\/$/, "");
+  const rules = {
+    hfName: [(v) => v.trim().length >= 3, "Please enter your full name."],
+    hfCnic: [(v) => /^\d{5}-\d{7}-\d$/.test(v), "Enter your 13-digit CNIC, e.g. 42101-1234567-1."],
+    hfPhone: [(v) => /^03\d{2}-\d{7}$/.test(v), "Enter an 11-digit mobile number starting with 03, e.g. 0300-1234567."],
+    hfEmail: [(v) => !v || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v), "Enter a valid email address, or leave it empty."],
+    hfSub: [(v) => !!v, "Choose your sub-division."],
+    hfAddress: [(v) => v.trim().length >= 5, "Enter the street, block or a nearby landmark."],
+    hfTitle: [(v) => v.trim().length >= 4, "Enter a short subject."],
+    hfDesc: [(v) => v.trim().length >= 15, "Describe the problem (at least 15 characters)."],
+    hfConsent: [(v, el) => el.checked, "Please confirm the information is accurate."]
+  };
+  const check = (id) => { const el = document.getElementById(id); const [ok, text] = rules[id]; const good = ok(el.value, el); el.classList.toggle("is-invalid", !good); el.classList.toggle("is-valid", good && el.type !== "checkbox" && !!el.value); form.querySelector(`[data-err="${id}"]`).textContent = good ? "" : text; return good; };
+  Object.keys(rules).forEach((id) => { const el = document.getElementById(id); el.addEventListener("blur", () => check(id)); el.addEventListener("change", () => check(id)); el.addEventListener("input", () => { if (el.classList.contains("is-invalid")) check(id); }); });
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault(); msg.innerHTML = "";
+    const bad = Object.keys(rules).filter((id) => !check(id));
+    if (bad.length) { document.getElementById(bad[0]).focus(); msg.innerHTML = `<div class="hf-alert">Please correct the ${bad.length} highlighted field${bad.length > 1 ? "s" : ""}.</div>`; return; }
+    if (!API) { msg.innerHTML = `<div class="hf-alert info"><i class="bi bi-info-circle"></i> Online submission opens soon. Until then, please register your complaint on <a href="tel:02199260049">(021) 99260049</a> or at the Complaint Cell, DC Office, Sector 15-A/1, Buffer Zone.</div>`; return; }
+    const btn = form.querySelector('button[type="submit"]'); btn.disabled = true; btn.innerHTML = '<span class="spinner-border spinner-border-sm"></span> Sending…';
+    try {
+      const fd = new FormData(form); fd.set("phone", fd.get("phone").replace(/\D/g, "")); fd.set("cnic", fd.get("cnic").replace(/\D/g, ""));
+      const j = await fetch(API + "/api/submit.php", { method: "POST", body: fd }).then((r) => r.json());
+      if (j.ok) { form.innerHTML = `<div class="cf-done"><i class="bi bi-check-circle-fill"></i><h3>Complaint registered</h3><p>Your reference number is</p><div class="cf-ref">${j.ref}</div><p>Category: <strong>${j.category}</strong></p><a class="btn btn-outline-primary" href="track-complaint.html?ref=${encodeURIComponent(j.ref)}">Track this complaint</a></div>`; return; }
+      msg.innerHTML = `<div class="hf-alert">${j.error || Object.values(j.errors || {}).join(" ") || "Something went wrong. Please try again."}</div>`;
+    } catch (err) { msg.innerHTML = '<div class="hf-alert">Could not reach the complaint system. Please try again or call (021) 99260049.</div>'; }
+    btn.disabled = false; btn.innerHTML = '<i class="bi bi-send"></i> Submit Complaint';
+  });
+})();

@@ -1774,3 +1774,109 @@ input[type="checkbox"], input[type="radio"] {
 .uc-panel[hidden]{display:none}
 @media(max-width:767px){.uc-tabs{grid-template-columns:repeat(2,1fr)}}
 .avatar-lg.placeholder-image{overflow:hidden}.avatar-lg.placeholder-image img{width:100%;height:100%;object-fit:cover;object-position:center top}
+/* ---- Model Roads Programme ---- */
+.mr-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:6px 0 26px}
+.mr-stats div{background:#fff;border:1px solid #e1ebe5;border-top:4px solid #0b5d3b;border-radius:14px;padding:16px;text-align:center}
+.mr-stats strong{display:block;font-size:1.9rem;color:#0b5d3b;font-weight:800}.mr-stats span{font-size:.88rem;color:#5b6b63}
+.mr-slides{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.mr-slides figure{margin:0;background:#fff;border:1px solid #e1ebe5;border-radius:14px;padding:8px;box-shadow:0 8px 22px rgba(11,93,59,.07)}
+.mr-slides img{width:100%;border-radius:8px;display:block}.mr-slides figcaption{font-size:.82rem;color:#5b6b63;padding:8px 4px 2px}
+.mr-sub-head{display:flex;gap:24px;align-items:center;background:#fff;border:1px solid #e1ebe5;border-radius:16px;padding:20px 24px;margin-bottom:18px}
+.mr-sub-head h3{margin:0 0 6px;color:#0b5d3b}
+.mr-ring{--p:50;flex:none;width:118px;height:118px;border-radius:50%;background:conic-gradient(#0b5d3b calc(var(--p)*1%),#e3eee8 0);display:grid;place-items:center;position:relative}
+.mr-ring::before{content:"";position:absolute;inset:12px;border-radius:50%;background:#fff}
+.mr-ring strong,.mr-ring span{position:relative;z-index:1;display:block;text-align:center;line-height:1.1}.mr-ring strong{font-size:1.25rem;color:#0b5d3b;align-self:end}.mr-ring span{font-size:.72rem;color:#5b6b63;align-self:start}
+.mr-ring{grid-template-rows:1fr 1fr}
+.mr-road-list{list-style:none;padding:0;margin:0}.mr-road-list li{padding:3px 0;font-size:.93rem}.mr-road-list em{font-style:normal;color:#5b6b63;font-size:.85rem;margin-left:6px}
+.mr-code{display:inline-block;background:#0b5d3b;color:#fff;border-radius:6px;padding:0 7px;font-size:.78rem;font-weight:700;margin-right:4px}
+.mr-photos{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.mr-photo{display:block;border-radius:12px;overflow:hidden;border:1px solid #e1ebe5;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.mr-photo img{width:100%;display:block;transition:transform .3s}.mr-photo:hover img{transform:scale(1.02)}
+.mr-photos .mr-photo:last-child:nth-child(odd){grid-column:1/-1;max-width:50%;justify-self:center;width:100%}
+.mr-table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:.94rem}
+.mr-table th{background:#0b5d3b;color:#fff;padding:10px 12px;text-align:left;font-weight:600}.mr-table td{padding:9px 12px;border-bottom:1px solid #eef3f0}
+.mr-table tfoot td{font-weight:800;background:#f3f8f5}.mr-bar{height:8px;border-radius:999px;background:#e3eee8;overflow:hidden;min-width:80px}.mr-bar i{display:block;height:100%;background:#0b5d3b}
+@media(max-width:767px){.mr-stats{grid-template-columns:repeat(2,1fr)}.mr-slides,.mr-photos{grid-template-columns:1fr}.mr-photos .mr-photo:last-child:nth-child(odd){max-width:100%}.mr-sub-head{flex-direction:column;text-align:center}.mr-table{font-size:.82rem}}
+/* ---- QA fixes, Dec 2026 ---- */
+/* service overview without empty placeholder */
+.svc-ov-card{display:flex;gap:28px;align-items:flex-start;background:#fff;border:1px solid #e1ebe5;border-radius:20px;padding:30px;box-shadow:0 10px 28px rgba(11,93,59,.06)}
+.svc-ov-icon{width:84px;height:84px;border-radius:22px;background:linear-gradient(135deg,#0b5d3b,#16855a);color:#fff;display:grid;place-items:center;font-size:2.4rem;flex:none}
+.svc-ov-body h2{margin:4px 0 10px}.svc-ov-body p{color:#4b5a52}
+.svc-ov-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+@media(max-width:767px){.svc-ov-card{flex-direction:column;padding:22px}.svc-ov-meta{grid-template-columns:1fr}}
+/* hero buttons same size */
+.page-hero .hero-buttons{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.page-hero .hero-buttons .btn{padding:.8rem 1.4rem;font-weight:700;min-height:48px;display:inline-flex;align-items:center;gap:6px;margin:0}
+.page-hero .hero-buttons .btn-outline-light{background:transparent!important;color:#fff!important;border:1.5px solid rgba(255,255,255,.8)!important}
+.page-hero .hero-buttons .btn-outline-light:hover{background:rgba(255,255,255,.15)!important}
+/* compact checklists (who can apply, documents) */
+.checklist{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px!important;max-width:1000px;margin:0 auto}
+.checklist .mini-panel{display:flex!important;flex-direction:row!important;align-items:center;gap:12px;padding:14px 16px!important;min-height:0!important;height:auto!important;border-radius:14px;text-align:left}
+.checklist .mini-panel i{font-size:1.2rem;color:#0b5d3b;margin:0!important;flex:none}
+.checklist .mini-panel strong{font-size:.95rem!important;font-weight:600;line-height:1.35}
+.checklist.single{grid-template-columns:minmax(0,640px);justify-content:center}
+.checklist.single .mini-panel{justify-content:center;text-align:center}
+/* numbered steps in a row */
+.svc-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.svc-step{position:relative;background:#fff;border:1px solid #e1ebe5;border-radius:18px;padding:22px 20px 20px;box-shadow:0 8px 22px rgba(11,93,59,.06)}
+.svc-step-no{position:absolute;right:16px;top:12px;font-size:2.4rem;font-weight:800;color:#e7f5ee;line-height:1}
+.svc-step h3{font-size:1.02rem;line-height:1.4;margin:8px 0 0}
+/* related + CTA buttons */
+.svc-more{padding:.4rem .9rem!important;font-size:.85rem!important;width:auto!important;align-self:flex-start}
+.cta-panel .cta-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-end}
+.cta-panel .cta-actions .btn{margin:0!important;min-height:46px;display:inline-flex;align-items:center;justify-content:center;padding:.7rem 1.2rem;font-weight:700;white-space:nowrap}
+@media(max-width:991px){.cta-panel .cta-actions{justify-content:flex-start}}
+/* complaint form: tidy fonts and invalid state */
+.cf .form-label{font-size:.9rem;font-weight:600;margin-bottom:.3rem}.cf .form-control,.cf .form-select{font-size:.95rem;padding:.55rem .8rem}
+.cf .form-control.is-invalid,.cf .form-select.is-invalid{border-color:#dc2626}
+/* links: no underline on hover */
+.link-button,.link-button:hover,.person-card a,.person-card a:hover,.profile-card a,.profile-card a:hover{text-decoration:none!important}
+/* equal-height officer cards with the same description length */
+.profile-card.large-card{height:100%}.profile-card.large-card>div:last-child{display:flex;flex-direction:column}
+.profile-card.large-card p{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.profile-card.large-card .link-button{margin-top:auto}
+.profile-img.placeholder-image img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.gov-site-link,.footer-gov-mark{color:inherit;text-decoration:none}.gov-site-link:hover,.footer-gov-mark:hover{text-decoration:underline}
+.feature-photo{overflow:hidden;padding:0!important}.feature-photo img{width:100%;height:100%;object-fit:cover}
+#about .card-grid,.card-grid.cg-4{grid-template-columns:repeat(4,1fr)}
+/* ===== QA fixes (Dec 2026) ===== */
+/* service overview: real photo instead of a large icon */
+.svc-ov-photo{margin:0;width:260px;flex:none;border-radius:18px;overflow:hidden;align-self:stretch;min-height:200px;box-shadow:0 10px 24px rgba(11,93,59,.12)}
+.svc-ov-photo img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:767px){.svc-ov-photo{width:100%;height:200px}}
+.feature-card .feature-photo{overflow:hidden;padding:0!important}.feature-card .feature-photo img{width:100%;height:100%;object-fit:cover}
+/* buttons: same height, aligned, never cut off */
+.hero-buttons .btn,.cta-actions .btn,.quick-links .btn{min-height:46px;display:inline-flex!important;align-items:center;justify-content:center;gap:6px;line-height:1.2;white-space:nowrap}
+.cta-panel{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.cta-panel .cta-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;max-width:100%}
+@media(max-width:991px){.cta-panel{flex-direction:column;align-items:flex-start}.cta-panel .cta-actions{justify-content:flex-start}}
+@media(max-width:575px){.cta-panel .cta-actions,.hero-buttons{flex-direction:column;align-items:stretch;width:100%}.cta-panel .cta-actions .btn,.hero-buttons .btn{width:100%;white-space:normal}}
+/* procedure steps: centred and equal height */
+.svc-steps{grid-template-columns:repeat(auto-fit,minmax(240px,320px));justify-content:center;align-items:stretch}
+.svc-step{height:100%}
+/* requirement lists: readable font, compact boxes, single item centred */
+.checklist .mini-panel{padding:.7rem 1rem;min-height:0;gap:.6rem;align-items:center}
+.checklist .mini-panel strong{font-size:.95rem;font-weight:600;line-height:1.35}
+.checklist.single{display:flex;justify-content:center}.checklist.single .mini-panel{max-width:620px;justify-content:center;text-align:center}
+/* related services: smaller View Details */
+.svc-more,.dept-card .btn-sm{padding:.35rem .8rem!important;font-size:.82rem!important;min-height:0!important;border-radius:8px}
+/* cards: buttons line up at the bottom */
+.dept-card{display:flex;flex-direction:column}
+.dept-card>.btn:last-child,.dept-card>a.btn:last-of-type{margin-top:auto;align-self:flex-start}
+/* no underline when hovering buttons, cards and Read More links */
+a.btn:hover,a.link-button:hover,.link-button:hover,a.service-card:hover,a.flow-card:hover,.profile-card a:hover,.person-card a:hover,.nr-card a:hover,.dept-card a:hover,.quick-links a:hover,footer a:hover,.footer-gov-mark:hover{text-decoration:none!important}
+.link-button{transition:gap .2s,color .2s}.link-button:hover{gap:10px;color:#0a7a4a}
+/* home leadership cards same height */
+#about .profile-card,.large-card{height:100%}
+#about .row>[class*="col-"]{display:flex}#about .row>[class*="col-"]>.profile-card{flex:1}
+/* footer: show the government mark is a link */
+.footer-gov-mark{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border:1px solid rgba(255,255,255,.3);border-radius:999px;transition:background .2s}
+.footer-gov-mark::after{content:"\F1C5";font-family:bootstrap-icons;font-size:.75rem;opacity:.8}
+.footer-gov-mark:hover{background:rgba(255,255,255,.12)}
+.site-footer a{cursor:pointer}
+/* home form validation */
+.hf-err{color:#b42318;font-size:.82rem;margin-top:4px}.hf-err:empty{display:none}
+.hf-alert{background:#fdecec;color:#8a1c1c;border-radius:10px;padding:10px 14px}.hf-alert.info{background:#eef6f1;color:#14532d}
+#homeComplaintForm .form-control.is-valid,#homeComplaintForm .form-select.is-valid{background-image:none}
+.card-grid,.balanced-grid{align-items:stretch!important}.balanced-grid>*{height:auto!important;align-self:stretch!important}.branch-card>.btn{margin-top:auto!important;align-self:flex-start}
+.profile-card.large-card>div:not(.profile-img){text-align:left!important}
