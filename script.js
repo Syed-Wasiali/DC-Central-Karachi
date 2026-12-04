@@ -375,3 +375,22 @@ document.addEventListener("click", function (event) {
     btn.disabled = false; btn.innerHTML = '<i class="bi bi-send"></i> Submit Complaint';
   });
 })();
+
+/* Complaint forms: typing only, no paste or drag-and-drop of text */
+(function () {
+  var SEL = "#homeComplaintForm, form.cf";
+  function block(e) {
+    var f = e.target.closest && e.target.closest(SEL);
+    if (!f || !e.target.matches("input:not([type=file]):not([type=checkbox]), textarea")) return;
+    e.preventDefault();
+    var n = f.querySelector(".no-paste-note");
+    if (!n) { n = document.createElement("p"); n.className = "no-paste-note"; n.setAttribute("role", "status"); f.insertBefore(n, f.firstChild); }
+    n.textContent = "For security, pasting is turned off on this form. Please type your details.";
+    clearTimeout(n._t); n._t = setTimeout(function () { n.textContent = ""; }, 4000);
+  }
+  ["paste", "drop"].forEach(function (ev) { document.addEventListener(ev, block, true); });
+  document.addEventListener("contextmenu", function (e) { if (e.target.closest && e.target.closest(SEL) && e.target.matches("input, textarea")) e.preventDefault(); }, true);
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll(SEL).forEach(function (f) { f.querySelectorAll("input, textarea").forEach(function (i) { i.setAttribute("autocomplete", "off"); }); });
+  });
+})();
