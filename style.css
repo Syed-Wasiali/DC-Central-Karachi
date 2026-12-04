@@ -1897,3 +1897,11 @@ a.btn:hover,a.link-button:hover,.link-button:hover,a.service-card:hover,a.flow-c
 .ut-offices{list-style:none;padding:0;margin:0}.ut-offices li{padding:8px 0;border-bottom:1px dashed #e1ebe5}.ut-offices li:last-child{border:0}
 .ut-offices strong{display:block;font-size:.92rem}.ut-offices span{display:block;font-size:.86rem;color:#4b5a52}.ut-offices a{font-size:.82rem;font-weight:600;color:#0b5d3b;text-decoration:none}
 @media(max-width:767px){.ut-cols{grid-template-columns:1fr}.ut-web{width:100%}}
+/* ---- Campaigns / Model Roads ---- */
+.camp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.camp-card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #e1ebe5;border-radius:16px;padding:20px;text-decoration:none;color:#1d2b24;box-shadow:0 6px 18px rgba(11,93,59,.05)}
+.camp-card>i{font-size:1.6rem;color:#0b5d3b}.camp-card h3{font-size:1.1rem;margin:0}.camp-card p{font-size:.9rem;color:#4b5a52;flex:1}.camp-card .btn{align-self:flex-start}
+.camp-card:hover{border-color:#0b5d3b}
+.mr-bar{height:8px;border-radius:6px;background:#e6efe9;min-width:90px;overflow:hidden;display:inline-block;width:70%;vertical-align:middle;margin-right:6px}.mr-bar span{display:block;height:100%;background:linear-gradient(90deg,#0b5d3b,#2fa36b)}
+.mr-total td{background:#f3f8f5!important}
+@media(max-width:991px){.camp-grid{grid-template-columns:1fr}}

@@ -1291,6 +1291,22 @@
           </div></section>
 `;
   }
+  function campaignSection(key) {
+    const W = window.DC_WORK; if (!W || !W.modelRoadTable) return "";
+    const subs = { "ac-1": "Liaquatabad", "ac-2": "Gulberg", "ac-3": "Nazimabad", "ac-4": "North Nazimabad", "ac-5": "New Karachi" };
+    if (key !== "deputy-commissioner" && !subs[key]) return "";
+    const sub = subs[key];
+    const area = sub ? `in ${sub}` : "across District Central";
+    const ini = (id) => W.initiatives.find((x) => x.id === id);
+    const cards = [["model-roads", "bi-signpost-split"], ["anti-encroachment", "bi-cone-striped"], ["illegal-construction", "bi-building-slash"]].map(([id, ic]) => { const x = ini(id); return `<a class="camp-card" href="initiatives.html#${id}"><i class="bi ${ic}"></i><span class="section-kicker">${x.category}</span><h3>${x.title}</h3><p>${x.summary.split(". ")[0]}.</p><span class="btn btn-outline-primary btn-sm">Read more</span></a>`; }).join("");
+    return `        <section class="section" id="campaigns"><div class="container">
+            <div class="section-heading" data-aos="fade-up"><span class="section-kicker">District Campaigns</span><h2>Model Roads, Encroachment and Illegal Construction</h2><p>Three campaigns led by the Deputy Commissioner and carried out ${sub ? "by the Assistant Commissioner " + area : "by the Assistant Commissioners " + area}.</p></div>
+            <div class="camp-grid">${cards}</div>
+            <h3 class="mt-4 mb-3">Model Roads ${sub ? "in " + sub : "– progress by road"}</h3>${W.modelRoadTable(sub)}
+            <p class="mt-3 mb-0"><i class="bi bi-megaphone"></i> To report illegal construction or an encroachment ${area}, <a href="complaint-registration.html">register a complaint</a> or call the DC Office on 021-99260038.</p>
+          </div></section>
+`;
+  }
   function officerMain(page) {
     const key = Object.keys(officerPages).find((item) => officerPages[item] === page);
     const content = officerContent[key] || {};
@@ -1370,7 +1386,7 @@ ${extra.announcements ? `        <section class="section">
             <div class="row g-4">${["Public facilitation counters remain available during office hours.", "Complaint follow-up is handled through the Complaint Cell and Control Room.", "Applicants should verify required documents before visiting service counters."].map((notice) => `<div class="col-md-4" data-aos="fade-up"><article class="news-card"><div class="news-img placeholder-image"><i class="bi bi-newspaper"></i></div><div><h3>Public Notice</h3><p>${notice}</p><a href="news.html">Read More</a></div></article></div>`).join("")}</div>
           </div>
         </section>` : ""}
-${ucSection(key)}        <section class="section muted-section" id="faq"><div class="container"><div class="section-heading" data-aos="fade-up"><span class="section-kicker">Citizen Support</span><h2>Frequently Asked Questions</h2></div>${faq("officerFaq", extra.office)}</div></section>
+${campaignSection(key)}${ucSection(key)}        <section class="section muted-section" id="faq"><div class="container"><div class="section-heading" data-aos="fade-up"><span class="section-kicker">Citizen Support</span><h2>Frequently Asked Questions</h2></div>${faq("officerFaq", extra.office)}</div></section>
         ${sharedSupport()}
       </main>${siteFooter()}${lightbox()}`;
   }
