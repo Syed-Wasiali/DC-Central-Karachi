@@ -1943,3 +1943,20 @@ html.protected img,html.protected video{-webkit-user-drag:none;user-drag:none;-w
 .tf-steps li.now span{color:#0b5d3b;font-weight:700}.tf-steps li.done span{color:#1d2b24}
 .tf-note{background:#fdecec;border-radius:10px;padding:8px 12px;font-size:.88rem;color:#8a1c1c}
 @media(max-width:767px){.track-flow{grid-template-columns:1fr 1fr}.track-flow li::after{display:none}}
+/* ---- Video 1: departments on video, hover effects ---- */
+.video-band .dept-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:none}
+.video-band .dept-card h3,.video-band .dept-card p{color:#fff}.video-band .dept-card p{opacity:.85}
+.video-band .dept-card>i{color:#9fe0bd;background:rgba(255,255,255,.12)}
+.video-band .dept-card a{color:#f2c94c}
+.video-band .dept-card:hover{background:#fff;border-color:#fff}.video-band .dept-card:hover h3{color:var(--primary)}.video-band .dept-card:hover p{color:#4b5a52}.video-band .dept-card:hover>i{color:var(--primary);background:#eaf4ee}.video-band .dept-card:hover a{color:var(--primary)}
+/* cards come forward slightly on hover */
+.person-card,.profile-card,.dept-card,.initiative-card,.download-card,.flow-card,.dc-photo,.nr-card,.act-card,.camp-card,.ut-card,.law-hero-photos img{transition:transform .25s ease,box-shadow .25s ease}
+.person-card:hover,.profile-card:hover,.dept-card:hover,.initiative-card:hover,.download-card:hover,.flow-card:hover,.nr-card:hover,.camp-card:hover{transform:translateY(-4px) scale(1.015);box-shadow:0 14px 30px rgba(11,93,59,.16)}
+.dc-photo:hover{transform:scale(1.03);box-shadow:0 12px 26px rgba(0,0,0,.25);z-index:2;position:relative}
+/* names and titles get an underline that slides in on hover */
+.person-card h3,.profile-card h3,.dept-card h3,.initiative-card h3,.nr-card h3,.camp-card h3,.act-body strong,.ut-head h3{text-decoration:underline 2px transparent;text-underline-offset:5px;transition:text-decoration-color .25s ease}
+.person-card:hover h3,.profile-card:hover h3,.dept-card:hover h3,.initiative-card:hover h3,.nr-card:hover h3,.camp-card:hover h3,.act-card:hover .act-body strong,.ut-card:hover .ut-head h3{text-decoration-color:currentColor}
+.section p a:not(.btn):hover,.check-list a:hover{text-decoration:underline!important;text-underline-offset:3px}
+@media(min-width:992px){#gallery .dc-photo-grid{grid-template-columns:repeat(3,1fr)}#initiatives .dc-photo-grid{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:576px) and (max-width:991px){#gallery .dc-photo-grid,#initiatives .dc-photo-grid{grid-template-columns:repeat(3,1fr)}}
+.video-band .dept-card>i{width:48px;height:48px;display:grid!important;place-items:center;border-radius:12px;flex:none}

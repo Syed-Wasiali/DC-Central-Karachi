@@ -338,7 +338,7 @@
   };
   const officerExtra = {
     "deputy-commissioner": {
-      "photo": "DC Central.jpg",
+      "photo": "DC Central HD.jpg",
       "office": "the DC Office",
       "roleText": [
         "Represents the Government of Sindh in the district and ensures that provincial policies and directions are carried out.",
@@ -365,7 +365,7 @@
       "announcements": true
     },
     "adc-1": {
-      "photo": "ADC I.jpeg",
+      "photo": "ADC I HD.jpg",
       "office": "the office of the Additional Deputy Commissioner-I",
       "roleText": [
         "Supports the Deputy Commissioner in running the district and acts on his behalf when assigned.",
@@ -1115,7 +1115,7 @@
               </div>
               <div class="d-flex flex-wrap align-items-center gap-3">
                 <span><i class="bi bi-clock"></i> Mon-Fri 9:00 AM - 5:00 PM</span>
-                <a href="tel:1122"><i class="bi bi-telephone"></i> Emergency Contact</a>
+                <a href="tel:02199260049"><i class="bi bi-telephone"></i> Emergency: 021-99260049</a>
                 <button class="top-link lang-soon" type="button" title="Urdu and Sindhi versions are coming soon">Urdu</button>
                 <button class="top-link" type="button" aria-label="Search"><i class="bi bi-search"></i></button>
               </div>
@@ -1323,7 +1323,7 @@
             <div class="section-heading" data-aos="fade-up"><span class="section-kicker">District Campaigns</span><h2>Model Roads, Encroachment and Illegal Construction</h2><p>Three campaigns led by the Deputy Commissioner and carried out ${sub ? "by the Assistant Commissioner " + area : "by the Assistant Commissioners " + area}.</p></div>
             <div class="camp-grid">${cards}</div>
             <h3 class="mt-4 mb-3">Model Roads ${sub ? "in " + sub : "– progress by road"}</h3>${W.modelRoadTable(sub)}
-            <p class="mt-3 mb-0"><i class="bi bi-megaphone"></i> To report illegal construction or an encroachment ${area}, <a href="complaint-registration.html">register a complaint</a> or call the DC Office on 021-99260038.</p>
+            <p class="mt-3 mb-0"><i class="bi bi-megaphone"></i> To report illegal construction or an encroachment ${area}, <a href="complaint-registration.html">register a complaint</a> or call the DC Office on 021-99260049.</p>
           </div></section>
 `;
   }
