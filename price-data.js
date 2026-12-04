@@ -1,14 +1,14 @@
 /* Official price lists notified by the Commissioner Karachi (Bureau of Supply & Prices).
    Source: https://www.facebook.com/profile.php?id=100064389264299 – updated automatically. */
 window.DC_PRICES = {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "source": "https://www.facebook.com/profile.php?id=100064389264299",
  "lists": [
   {
    "key": "fruits",
    "title": "Fruits",
    "desc": "Fruit rates for retail and wholesale (mandi)",
-   "date": "2026-12-02",
+   "date": "2026-12-04",
    "standing": false,
    "image": "images/prices/fruits.jpg"
   },
@@ -16,7 +16,7 @@ window.DC_PRICES = {
    "key": "vegetables",
    "title": "Vegetables",
    "desc": "Vegetable rates for retail and wholesale (mandi)",
-   "date": "2026-12-02",
+   "date": "2026-12-04",
    "standing": false,
    "image": "images/prices/vegetables.jpg"
   },
@@ -24,7 +24,7 @@ window.DC_PRICES = {
    "key": "chicken",
    "title": "Chicken",
    "desc": "Live and dressed chicken, retail and wholesale",
-   "date": "2026-12-02",
+   "date": "2026-12-04",
    "standing": false,
    "image": "images/prices/chicken.jpg"
   },
