@@ -385,7 +385,7 @@
       ]
     },
     "adc-2": {
-      "photo": "Rizwan Alam.jpg",
+      "photo": "Rizwan Alam ADC.jpg",
       "office": "the office of the Additional Deputy Commissioner-II",
       "roleText": [
         "Supports the Deputy Commissioner in keeping public order across the district.",
@@ -425,7 +425,7 @@
       ]
     },
     "ac-2": {
-      "photo": "Umar Iqbal.jpg",
+      "photo": "Umar Iqbal AC.jpg",
       "office": "the office of the Assistant Commissioner Gulberg",
       "roleText": [
         "Supervises the Mukhtiarkar's office, land records and revenue matters in Gulberg.",
@@ -485,7 +485,7 @@
       ]
     },
     "ac-5": {
-      "photo": "Fareed haneef.jpeg",
+      "photo": "Fareed Haneef AC.jpg",
       "office": "the office of the Assistant Commissioner New Karachi",
       "roleText": [
         "Heads the administration of New Karachi sub-division on behalf of the Deputy Commissioner.",
