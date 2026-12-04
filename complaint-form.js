@@ -41,9 +41,12 @@
     </form></div></section>`;
   };
 
+  window.trackForm = function () {
+    return `<form class="cf tf" novalidate><div class="row g-3 align-items-end"><div class="col-md-5"><label class="form-label">Reference number</label><input class="form-control" name="ref" placeholder="DCC-26-00012"></div><div class="col-md-4"><label class="form-label">Mobile number</label><input class="form-control" name="phone" inputmode="numeric" maxlength="12" placeholder="0300-1234567"></div><div class="col-md-3"><button class="btn btn-primary-gradient w-100" type="submit"><i class="bi bi-search"></i> Track</button></div></div><div class="cf-msg"></div><div class="tf-result"></div></form>`;
+  };
   window.trackFormSection = function () {
     return `<section class="section" id="track-online"><div class="container"><div class="section-heading"><span class="section-kicker">Track Online</span><h2>Check Your Complaint Status</h2><p>Enter the reference number you received (for example DCC-26-00012) and the mobile number you gave.</p></div>
-    <div class="row justify-content-center"><div class="col-lg-8"><form class="cf tf" novalidate><div class="row g-3 align-items-end"><div class="col-md-5"><label class="form-label">Reference number</label><input class="form-control" name="ref" placeholder="DCC-26-00012"></div><div class="col-md-4"><label class="form-label">Mobile number</label><input class="form-control" name="phone" inputmode="numeric" maxlength="12" placeholder="0300-1234567"></div><div class="col-md-3"><button class="btn btn-primary-gradient w-100" type="submit"><i class="bi bi-search"></i> Track</button></div></div><div class="cf-msg"></div><div class="tf-result"></div></form></div></div></div></section>`;
+    <div class="row justify-content-center"><div class="col-lg-8">${window.trackForm()}</div></div></div></section>`;
   };
 
   const fmt = (d) => { const x = new Date(String(d).replace(" ", "T")); return isNaN(x) ? d : x.toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "numeric", minute: "2-digit" }); };
@@ -113,6 +116,12 @@
     });
   }
 
+  function stepper(k) {
+    if (k === "rejected") return '<p class="tf-note"><i class="bi bi-info-circle"></i> This complaint could not be acted on. The reason is given in the updates below.</p>';
+    const steps = [["new", "Received", "bi-inbox"], ["assigned", "Assigned", "bi-person-check"], ["in-progress", "In progress", "bi-tools"], ["resolved", "Resolved", "bi-check2-circle"], ["closed", "Closed", "bi-archive"]];
+    const at = Math.max(0, steps.findIndex((x) => x[0] === k));
+    return `<ol class="tf-steps">${steps.map(([key, l, ic], i) => `<li class="${i < at ? "done" : i === at ? "now" : ""}"><i class="bi ${ic}"></i><span>${l}</span></li>`).join("")}</ol>`;
+  }
   function initTrack(form) {
     const msg = form.querySelector(".cf-msg"), out = form.querySelector(".tf-result");
     const pre = new URLSearchParams(location.search).get("ref"); if (pre) form.ref.value = pre;
@@ -122,7 +131,7 @@
       try {
         const r = await fetch(`${API}/api/track.php?ref=${encodeURIComponent(form.ref.value.trim())}&phone=${encodeURIComponent(form.phone.value.trim())}`); const j = await r.json();
         if (!j.ok) { msg.innerHTML = `<div class="cf-alert">${esc(j.error)}</div>`; return; }
-        out.innerHTML = `<div class="tf-card"><div class="tf-head"><div><span>Reference</span><strong>${esc(j.ref)}</strong></div><span class="tf-status tf-${esc(j.status_key)}">${esc(j.status)}</span></div><dl><dt>Category</dt><dd>${esc(j.category)}</dd><dt>Sub-division</dt><dd>${esc(j.subdivision)}</dd><dt>Handled by</dt><dd>${esc(j.office)}</dd><dt>Registered</dt><dd>${esc(fmt(j.submitted))}</dd><dt>Last update</dt><dd>${esc(fmt(j.updated))}</dd></dl><h4>Updates</h4><ul class="tf-updates">${j.updates.map((u) => `<li><span>${esc(fmt(u.date))}</span>${esc(u.text)}</li>`).join("")}</ul></div>`;
+        out.innerHTML = `<div class="tf-card"><div class="tf-head"><div><span>Reference</span><strong>${esc(j.ref)}</strong></div><span class="tf-status tf-${esc(j.status_key)}">${esc(j.status)}</span></div>${stepper(j.status_key)}<dl><dt>Category</dt><dd>${esc(j.category)}</dd><dt>Sub-division</dt><dd>${esc(j.subdivision)}</dd><dt>Handled by</dt><dd>${esc(j.office)}</dd><dt>Registered</dt><dd>${esc(fmt(j.submitted))}</dd><dt>Last update</dt><dd>${esc(fmt(j.updated))}</dd></dl><h4>Updates</h4><ul class="tf-updates">${j.updates.map((u) => `<li><span>${esc(fmt(u.date))}</span>${esc(u.text)}</li>`).join("")}</ul></div>`;
       } catch (err) { msg.innerHTML = '<div class="cf-alert">Could not reach the complaint system. Please try again later.</div>'; }
     });
   }

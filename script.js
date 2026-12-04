@@ -394,3 +394,23 @@ document.addEventListener("click", function (event) {
     document.querySelectorAll(SEL).forEach(function (f) { f.querySelectorAll("input, textarea").forEach(function (i) { i.setAttribute("autocomplete", "off"); }); });
   });
 })();
+
+/* Home: complaint tracking form */
+document.addEventListener("DOMContentLoaded", function () {
+  var h = document.getElementById("homeTrackForm");
+  if (h && window.trackForm) h.innerHTML = window.trackForm();
+});
+
+/* Content protection: no right-click saving, dragging, copying, saving or printing (price list pages excepted) */
+(function () {
+  if (/price/i.test(location.pathname)) return;
+  document.documentElement.classList.add("protected");
+  var inForm = function (t) { return t.closest && t.closest("input, textarea, select, [contenteditable]"); };
+  document.addEventListener("contextmenu", function (e) { if (!inForm(e.target)) e.preventDefault(); });
+  document.addEventListener("dragstart", function (e) { if (!inForm(e.target)) e.preventDefault(); });
+  ["copy", "cut"].forEach(function (ev) { document.addEventListener(ev, function (e) { if (!inForm(e.target)) e.preventDefault(); }); });
+  document.addEventListener("keydown", function (e) {
+    var k = (e.key || "").toLowerCase(), mod = e.ctrlKey || e.metaKey;
+    if ((mod && ["s", "p", "u"].indexOf(k) > -1) || (mod && e.shiftKey && ["i", "j", "c"].indexOf(k) > -1) || k === "f12") e.preventDefault();
+  });
+})();
