@@ -116,7 +116,7 @@ function header(page) {
               <div class="header-actions">
                 <a href="https://www.facebook.com/deputycommissionerCentral" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
                 <a href="https://www.instagram.com/dcentralkarachi/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                <span class="social-soon" title="YouTube account coming soon" aria-label="YouTube (coming soon)"><i class="bi bi-youtube"></i></span>
+                <a href="https://www.youtube.com/@dccentralkarachi" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
                 <a class="complaint-btn" href="complaint-registration.html"><i class="bi bi-chat-square-text"></i> Complaint</a>
               </div>
             </div>
@@ -174,7 +174,7 @@ function footer() {
           <div class="col-lg-4">
             <a class="brand-lockup footer-brand" href="index.html"><span class="gov-logo"><img src="images/sindh-govt-logo.png" alt="Government of Sindh logo"></span><span><strong>District Central Karachi</strong><small>Government of Sindh</small></span></a>
             <p>Official district portal for public information, citizen services, administrative updates, and complaint facilitation.</p>
-            <div class="footer-social"><a href="https://www.facebook.com/deputycommissionerCentral" target="_blank" rel="noopener"><i class="bi bi-facebook"></i></a><a href="https://www.instagram.com/dcentralkarachi/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a><span class="social-soon" title="YouTube account coming soon" aria-label="YouTube (coming soon)"><i class="bi bi-youtube"></i></span></div>
+            <div class="footer-social"><a href="https://www.facebook.com/deputycommissionerCentral" target="_blank" rel="noopener"><i class="bi bi-facebook"></i></a><a href="https://www.instagram.com/dcentralkarachi/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="https://www.youtube.com/@dccentralkarachi" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a></div>
           </div>
           <div class="col-6 col-lg-2"><h3>Quick Links</h3><a href="about.html">About</a><a href="news.html">News</a><a href="index.html#gallery">Gallery</a></div>
           <div class="col-6 col-lg-2"><h3>Branches</h3><a href="revenue.html">Revenue</a><a href="accounts-branch.html">Accounts</a><a href="it-cell.html">IT Cell</a><a href="complaint-cell.html">Complaint Cell</a></div>
@@ -214,6 +214,11 @@ function sectionHead(kicker, title, text = "") {
   return `<div class="section-heading" data-aos="fade-up"><span class="section-kicker">${kicker}</span><h2>${title}</h2>${text ? `<p>${text}</p>` : ""}</div>`;
 }
 
+function catCard(title, i, text) {
+  const W = window.DC_WORK || {};
+  const img = ["images/gallery/dc-13.jpg", "images/activities/ac-1/a10-1.jpg", "images/activities/ac-4/g01-2.jpg", "images/activities/ac-1/a01-1.jpg", "images/gallery/green-h2.jpg", "images/gallery/mr-01.jpg", W.pick ? "images/gallery/" + W.pick("fire", 1)[0][0] : "", "images/gallery/dc-02.jpg", "images/gallery/dc-01.jpg", W.pick ? "images/gallery/" + W.pick("polio", 1)[0][0] : ""][i];
+  return `<div class="col-md-6 col-lg-4 cat-col"><article class="initiative-card cat-card h-100" data-aos="fade-up"><div class="placeholder-image cover-photo"><img src="${img}" alt="${title}" loading="lazy"></div><div class="p-3"><h3>${title}</h3><p>${text}</p></div></article></div>`;
+}
 function iconCard(icon, title, text) {
   return `<article class="dept-card" data-aos="fade-up"><i class="bi ${icon}"></i><h3>${title}</h3><p>${text}</p></article>`;
 }
@@ -366,7 +371,7 @@ function initiativesPage() {
     <section class="section"><div class="container">${sectionHead("2026", "Flagship Initiatives", "The main initiatives of the District Administration Central in 2026, taken from the district's official Facebook page.")}<div class="row g-4">${INI.map((x) => `<div class="col-md-6 col-lg-3"><a class="text-decoration-none" href="${x.link || "#" + x.id}"><article class="initiative-card h-100" data-aos="fade-up">${(() => { const c = W.pick(W.initiativePhotoCat[x.id], 1)[0]; return c ? `<div class="placeholder-image cover-photo"><img src="images/gallery/${c[0]}" alt="${x.title}" loading="lazy"></div>` : x.cover ? `<div class="placeholder-image cover-photo logo-cover"><img src="${x.cover}" alt="${x.title}" loading="lazy"></div>` : `<div class="placeholder-image"><i class="bi ${x.icon}"></i></div>`; })()}<div class="p-3"><span class="section-kicker">${x.category}</span><h3>${x.title}</h3><p>${x.summary.split(". ")[0]}.</p><span class="btn btn-outline-primary btn-sm">Read more</span></div></article></a></div>`).join("")}</div></div></section>
     ${INI.map((x, n) => `<section class="section ${n % 2 ? "" : "muted-section"}" id="${x.id}"><div class="container"><div class="row g-4 align-items-start"><div class="col-lg-5" data-aos="fade-right"><span class="section-kicker">${x.category}</span><h2>${x.title}</h2><p>${x.summary}</p>${x.link ? `<a class="btn btn-primary-gradient" href="${x.link}">Find out more</a>` : ""}<div class="dc-photo-grid dc-photo-strip">${W.pick(W.initiativePhotoCat[x.id], 4).map((p) => W.photoTile(p)).join("")}</div></div><div class="col-lg-7" data-aos="fade-left"><div class="timeline-list">${x.timeline.map(([m, t]) => `<article class="timeline-card"><span class="section-kicker">${m}</span><p class="mb-0">${t}</p></article>`).join("")}</div></div></div>${x.id === "model-roads" ? `<h3 class="mt-4 mb-3">Road-by-road progress</h3>${W.modelRoadTable()}<div class="dc-photo-grid mt-3">${W.pick("modelroad", 10).slice(4).map((p) => W.photoTile(p)).join("")}</div>` : ""}</div></section>`).join("")}
     <section class="section"><div class="container">${sectionHead("Monthly Report", "District Central at Work – 2026", "The main focus of the District Administration each month, from the official Facebook page.")}<div class="table-responsive"><table class="table press-table"><thead><tr><th>Month</th><th>Main work</th></tr></thead><tbody>${W.months.map(([m, t]) => `<tr><td><strong>${m}</strong></td><td>${t}</td></tr>`).join("")}</tbody></table></div><p class="text-center mt-3"><a class="btn btn-outline-primary" href="${W.source}" target="_blank" rel="noopener"><i class="bi bi-facebook"></i> See all updates on Facebook</a></p></div></section>
-    <section class="section muted-section"><div class="container">${sectionHead("Categories", "Initiative Categories", "The district administration's work is organised around ten areas of public service. Each category brings together the campaigns and programmes run in that area.")}<div class="card-grid">${cats.map((x, i) => iconCard("bi-grid", x, [
+    <section class="section muted-section"><div class="container">${sectionHead("Categories", "Initiative Categories", "The district administration's work is organised around ten areas of public service. Each category brings together the campaigns and programmes run in that area.")}<div class="row g-4">${cats.map((x, i) => catCard(x, i, [
       "Programmes that support vulnerable citizens, including financial assistance and compensation cases.",
       "Monitoring of development schemes in the district to ensure quality and timely completion.",
       "Market inspections and action against overcharging, hoarding and profiteering.",

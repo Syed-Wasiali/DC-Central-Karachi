@@ -357,7 +357,7 @@
         "Regular field visits to markets, public offices and service points to check service quality and resolve problems on the spot."
       ],
       "timeline": [["Jul 2022", "Taimuria Library in North Nazimabad opened round the clock, the first 24-hour public library in Karachi."], ["Oct 2022", "Parking and entry fees abolished in all parks of the district."], ["Jan 2023", "Naseerabad Public Library, Block 14, F.B. Area, reopened as the second 24-hour library; five-day Chrysanthemum exhibition held."], ["Nov 2024", "Federal Ombudsman's open court held at the DC Office; market and citizen complaints resolved on the spot, and a crackdown on illegal water connections."], ["2025", "More than 300 makeshift huts removed from the Lyari River bed near Teen Hatti."], ["2026", "Commemorative Blue Plaques placed at the homes of Sadequain, Amjad Sabri, Umar Sharif and other legends of District Central."], ["Aug 2026", "Model Roads Programme launched on ten priority roads; 779 of 1,093 issues resolved by November 2026."], ["Dec 2026", "Crackdown on illegal construction with the SBCA in Gulberg, and anti-encroachment drives in every subdivision."], ["Dec 2026", "District Central digital portal launched with online complaints, tracking, price lists and officer activity pages."]],
-      "announcements": true
+      "announcements": false
     },
     "adc-1": {
       "photo": "ADC I HD.jpg",
@@ -1137,7 +1137,7 @@
                 <div class="header-actions">
                   <a href="https://www.facebook.com/deputycommissionerCentral" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
                   <a href="https://www.instagram.com/dcentralkarachi/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                  <span class="social-soon" title="YouTube account coming soon" aria-label="YouTube (coming soon)"><i class="bi bi-youtube"></i></span>
+                  <a href="https://www.youtube.com/@dccentralkarachi" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
                   <a class="complaint-btn" href="#contact-cta"><i class="bi bi-chat-square-text"></i> Complaint</a>
                 </div>
               </div>
@@ -1193,7 +1193,7 @@
             <div class="col-lg-4">
               <a class="brand-lockup footer-brand" href="index.html"><span class="gov-logo"><img src="images/sindh-govt-logo.png" alt="Government of Sindh logo"></span><span><strong>District Central Karachi</strong><small>Government of Sindh</small></span></a>
               <p>Official district portal for public information, citizen services, administrative updates, and complaint facilitation.</p>
-              <div class="footer-social"><a href="https://www.facebook.com/deputycommissionerCentral" target="_blank" rel="noopener"><i class="bi bi-facebook"></i></a><a href="https://www.instagram.com/dcentralkarachi/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a><span class="social-soon" title="YouTube account coming soon" aria-label="YouTube (coming soon)"><i class="bi bi-youtube"></i></span></div>
+              <div class="footer-social"><a href="https://www.facebook.com/deputycommissionerCentral" target="_blank" rel="noopener"><i class="bi bi-facebook"></i></a><a href="https://www.instagram.com/dcentralkarachi/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="https://www.youtube.com/@dccentralkarachi" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a></div>
             </div>
             <div class="col-6 col-lg-2"><h3>Quick Links</h3><a href="about.html">About</a><a href="news.html">News</a><a href="index.html#gallery">Gallery</a></div>
             <div class="col-6 col-lg-2"><h3>Branches</h3><a href="revenue.html">Revenue</a><a href="accounts-branch.html">Accounts</a><a href="it-cell.html">IT Cell</a><a href="complaint-cell.html">Complaint Cell</a></div>
@@ -1286,13 +1286,26 @@
           </div></section>
 `;
   }
-  const DC_VIDEOS = [["756SY5HrDDs", "Taha Saleem Unfiltered: the real challenges of a Deputy Commissioner", "BOL News · Sarkari Dialogues"], ["uFh55vKfsdU", "Deputy Commissioner Central in action", "Channel 5 · Manzar-e-Aam"], ["V8bQP_hjLKw", "District Central's real issues, beyond illegal construction", "Digital Tashakur News"], ["H_nlipSnJUY", "Crackdown on illegal construction and the portion mafia", "District Central"], ["qSOFb11EnTc", "DC Central on sealing dangerous buildings", "Dawn News"], ["z-ydUyB18pQ", "Polio campaign launched: DC Central gives drops to children", "Karachi Digital Network"], ["QQAIB26ixE0", "Taha Saleem on his work as Deputy Commissioner Central", "Voice of Nation"], ["7UYKhIaYqv8", "Deputy Commissioner Central live on K21 News", "K21 News"]];
+  const DC_VIDEOS = [["1vpzxmyES5k", "Domicile and PRC from home: the process goes digital", "ARY News · Bakhabar Savera"], ["dHPvfwhnJ10", "Sindh launches online Domicile and PRC service", "SAMAA TV"], ["FMBibDuqazs", "Celebrating Sweet Success with Taha Saleem", "Institute of Business Management"], ["756SY5HrDDs", "Taha Saleem Unfiltered: the real challenges of a Deputy Commissioner", "BOL News · Sarkari Dialogues"], ["uFh55vKfsdU", "Deputy Commissioner Central in action", "Channel 5 · Manzar-e-Aam"], ["V8bQP_hjLKw", "District Central's real issues, beyond illegal construction", "Digital Tashakur News"], ["H_nlipSnJUY", "Crackdown on illegal construction and the portion mafia", "District Central"], ["qSOFb11EnTc", "DC Central on sealing dangerous buildings", "Dawn News"], ["z-ydUyB18pQ", "Polio campaign launched: DC Central gives drops to children", "Karachi Digital Network"], ["QQAIB26ixE0", "Taha Saleem on his work as Deputy Commissioner Central", "Voice of Nation"], ["7UYKhIaYqv8", "Deputy Commissioner Central live on K21 News", "K21 News"], ["UQ740HcWsJs", "DC Central Taha Saleem: the man of commitment", "Now News Network"]];
   const DC_SHORTS = [["Ui47NJXc-Ng", "Chaltay Phirtay with DC Central"], ["00APSM3OacE", "No hotel set-up without SOPs"], ["ArFhVz-nYtc", "On illegal portions"], ["b9Y5M6kh9JU", "Food and transport for polio workers"], ["pqhkypAUL5A", "Protecting the public is our duty"], ["MUtvs2W-1Mo", "Meeting with the Sindh Food Authority"]];
+  function dcInitiativesSection() {
+    const W = window.DC_WORK; if (!W) return "";
+    const ini = W.initiatives.filter((x) => x.id !== "css-corner");
+    const cats = [...new Set(ini.flatMap((x) => [].concat(W.initiativePhotoCat[x.id] || [])))];
+    return `        <section class="section muted-section" id="dc-initiatives"><div class="container">
+            <div class="section-heading" data-aos="fade-up"><span class="section-kicker">Initiatives of the DC</span><h2>Initiatives of Deputy Commissioner Taha Saleem</h2><p>Every campaign and programme led by the Deputy Commissioner Central. Select one to read the full story.</p></div>
+            <div class="row g-4">${ini.map((x) => { const c = W.pick(W.initiativePhotoCat[x.id], 1)[0]; return `<div class="col-md-6 col-lg-3"><a class="text-decoration-none" href="${x.link || "initiatives.html#" + x.id}"><article class="initiative-card h-100" data-aos="fade-up">${c ? `<div class="placeholder-image cover-photo"><img src="images/gallery/${c[0]}" alt="${x.title}" loading="lazy"></div>` : x.cover ? `<div class="placeholder-image cover-photo logo-cover"><img src="${x.cover}" alt="${x.title}" loading="lazy"></div>` : `<div class="placeholder-image"><i class="bi ${x.icon}"></i></div>`}<div class="p-3"><span class="section-kicker">${x.category}</span><h3>${x.title}</h3><p>${x.summary.split(". ")[0]}.</p><span class="btn btn-outline-primary btn-sm">Read more</span></div></article></a></div>`; }).join("")}</div>
+            <h3 class="mt-5 mb-3">Photos from the initiatives</h3>
+            ${W.photoGrid(cats, 24)}
+            <p class="text-center mt-3"><a class="btn btn-primary-gradient" href="initiatives.html#gallery">Open the full photo gallery</a></p>
+          </div></section>
+`;
+  }
   function mediaSection(key) {
     if (key !== "deputy-commissioner") return "";
     const card = ([id, t, src], short) => `<button type="button" class="yt-card${short ? " short" : ""}" data-yt="${id}" aria-label="Play: ${t}"><span class="yt-thumb"><img src="https://i.ytimg.com/vi/${id}/${short ? "hq2" : "hqdefault"}.jpg" alt="" loading="lazy"><i class="bi bi-play-fill"></i></span><span class="yt-text"><strong>${t}</strong>${src ? `<small>${src}</small>` : ""}</span></button>`;
     return `        <section class="section" id="media"><div class="container">
-            <div class="section-heading" data-aos="fade-up"><span class="section-kicker">In the Media</span><h2>Interviews and Videos</h2><p>Interviews, talk shows and news reports on the work of the Deputy Commissioner Central. Select a video to play it here.</p></div>
+            <div class="section-heading" data-aos="fade-up"><span class="section-kicker">In the Media</span><h2>Interviews and Videos</h2><p>Interviews, talk shows and news reports on the work of the Deputy Commissioner Central. Select a video to play it here.</p><a class="btn btn-outline-primary btn-sm mt-2" href="https://www.youtube.com/@dccentralkarachi" target="_blank" rel="noopener"><i class="bi bi-youtube"></i> Our YouTube channel</a></div>
             <div class="yt-grid">${DC_VIDEOS.map((v) => card(v, false)).join("")}</div>
             <h3 class="mt-5 mb-3">Shorts</h3>
             <div class="yt-shorts">${DC_SHORTS.map(([id, t]) => card([id, t, ""], true)).join("")}</div>
@@ -1392,7 +1405,7 @@
             <div class="row g-4">${["Public Facilitation", "Price Monitoring", "Complaint Follow-up", "Field Coordination"].map((title, i) => `<div class="col-md-6 col-lg-3" data-aos="zoom-in"><article class="initiative-card"><a class="placeholder-image cover-photo d-block" href="${["citizen-services.html", "price-list.html", "complaint-registration.html", "initiatives.html#anti-encroachment"][i]}"><img src="${["images/gallery/dc-01.jpg", "images/activities/ac-4/g01-2.jpg", "images/gallery/dc-02.jpg", "images/activities/ac-1/a01-1.jpg"][i]}" alt="${title}" loading="lazy"></a><h3>${title}</h3><p>${(extra.initiatives || [])[i] || ""}</p><a href="initiatives.html">Read More</a></article></div>`).join("")}</div>
           </div>
         </section>
-${((window.DC_WORK || {}).officers || {})[key] ? `        <section class="section">
+${key === "deputy-commissioner" ? "" : `${((window.DC_WORK || {}).officers || {})[key] ? `        <section class="section">
           <div class="container">
             <div class="section-heading" data-aos="fade-up"><span class="section-kicker">2026</span><h2>Committees and Work in 2026</h2><p>Meetings chaired, committees led and work done by this office in 2026, as published on the official Facebook page of the District Administration Central.</p></div>
             <div class="timeline-list">${window.DC_WORK.officers[key].map(([m, t]) => `<article class="timeline-card" data-aos="fade-up"><span class="section-kicker">${m}</span><p class="mb-0">${t}</p></article>`).join("")}</div>
@@ -1413,13 +1426,34 @@ ${((window.DC_WORK || {}).officers || {})[key] ? `        <section class="sectio
             </div>
           </div>
         </section>
-${extra.announcements ? `        <section class="section">
+`}${extra.announcements ? `        <section class="section">
           <div class="container">
             <div class="section-heading" data-aos="fade-up"><span class="section-kicker">Announcements</span><h2>Latest Announcements</h2></div>
             <div class="row g-4">${["Public facilitation counters remain available during office hours.", "Complaint follow-up is handled through the Complaint Cell and Control Room.", "Applicants should verify required documents before visiting service counters."].map((notice) => `<div class="col-md-4" data-aos="fade-up"><article class="news-card"><div class="news-img placeholder-image"><i class="bi bi-newspaper"></i></div><div><h3>Public Notice</h3><p>${notice}</p><a href="news.html">Read More</a></div></article></div>`).join("")}</div>
           </div>
         </section>` : ""}
-${activitySection(key)}${mediaSection(key)}${campaignSection(key)}${ucSection(key)}        <section class="section muted-section" id="faq"><div class="container"><div class="section-heading" data-aos="fade-up"><span class="section-kicker">Citizen Support</span><h2>Frequently Asked Questions</h2></div>${faq("officerFaq", extra.office)}</div></section>
+${activitySection(key)}${mediaSection(key)}${campaignSection(key)}${ucSection(key)}${key === "deputy-commissioner" ? dcInitiativesSection() + `        <section class="section muted-section">
+          <div class="container">
+            <div class="row g-4 align-items-start">
+              <div class="${(extra.timeline || []).length ? "col-lg-7" : "col-12"}" data-aos="fade-right">
+                <div class="section-heading text-start"><span class="section-kicker">Gallery</span><h2>Photo Gallery</h2></div>
+                ${((window.DC_WORK || {}).officerPhotoCat || {})[key] ? window.DC_WORK.photoGrid(window.DC_WORK.officerPhotoCat[key], 24).replace(/<\/div>$/, ((window.DC_ACTIVITIES || {})[key] || []).flatMap(([t, d, m, ps]) => ps.map((p) => [p, t])).slice(0, Math.max(0, 12 - window.DC_WORK.pick(window.DC_WORK.officerPhotoCat[key], 12).length)).map(([p, t]) => `<figure class="dc-photo"><img src="images/activities/${p}" alt="${t}" loading="lazy"><figcaption>${t}</figcaption></figure>`).join("") + "</div>") : ((window.DC_ACTIVITIES || {})[key] || []).length ? `<div class="dc-photo-grid">${window.DC_ACTIVITIES[key].flatMap(([t, d, m, ps]) => ps.map((p) => [p, t])).slice(0, 12).map(([p, t]) => `<figure class="dc-photo"><img src="images/activities/${p}" alt="${t}" loading="lazy"><figcaption>${t}</figcaption></figure>`).join("")}</div>` : `<div class="gallery-grid">${[1, 2, 3, 4, 5, 6].map(() => `<button class="placeholder-image image-zoom border-0 gallery-lightbox" type="button" aria-label="Open gallery image"><i class="bi bi-image"></i></button>`).join("")}</div>`}
+              </div>
+              ${(extra.timeline || []).length ? `<div class="col-lg-5" data-aos="fade-left">
+                <div class="section-heading text-start"><span class="section-kicker">Achievements</span><h2>Timeline</h2></div>
+                <div class="timeline-list">${extra.timeline.map(([title, text]) => `<article class="timeline-card"><span class="section-kicker">District Central</span><h3>${title}</h3><p>${text}</p></article>`).join("")}</div>
+              </div>` : ""}
+            </div>
+          </div>
+        </section>
+${((window.DC_WORK || {}).officers || {})[key] ? `        <section class="section">
+          <div class="container">
+            <div class="section-heading" data-aos="fade-up"><span class="section-kicker">2026</span><h2>Committees and Work in 2026</h2><p>Meetings chaired, committees led and work done by this office in 2026, as published on the official Facebook page of the District Administration Central.</p></div>
+            <div class="timeline-list">${window.DC_WORK.officers[key].map(([m, t]) => `<article class="timeline-card" data-aos="fade-up"><span class="section-kicker">${m}</span><p class="mb-0">${t}</p></article>`).join("")}</div>
+            <p class="text-center mt-3"><a class="btn btn-outline-primary" href="https://www.facebook.com/deputycommissionerCentral" target="_blank" rel="noopener"><i class="bi bi-facebook"></i> More updates on Facebook</a></p>
+          </div>
+        </section>
+` : ""}` : ""}        <section class="section muted-section" id="faq"><div class="container"><div class="section-heading" data-aos="fade-up"><span class="section-kicker">Citizen Support</span><h2>Frequently Asked Questions</h2></div>${faq("officerFaq", extra.office)}</div></section>
         ${sharedSupport()}
       </main>${siteFooter()}${lightbox()}`;
   }

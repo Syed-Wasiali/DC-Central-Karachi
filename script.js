@@ -188,7 +188,8 @@ document.addEventListener("click", function (event) {
     if (!form) return;
     e.preventDefault();
     const q = (form.querySelector("input").value || "").trim();
-    location.href = "search.html" + (q ? "?q=" + encodeURIComponent(q) : "");
+    const go = { noc: "noc.html", "no objection": "noc.html", domicile: "domicile.html", prc: "prc.html", "arms": "arms-license.html", "arms licence": "arms-license.html", "arms license": "arms-license.html", "price list": "price-list.html", prices: "price-list.html", complaint: "complaint-registration.html", "track complaint": "complaint-registration.html#track", "revenue certificate": "revenue-certificate.html", utilities: "utilities.html", "k-electric": "utilities.html", police: "law-order.html", uc: "deputy-commissioner.html#union-committees" }[q.toLowerCase()];
+    location.href = go || "search.html" + (q ? "?q=" + encodeURIComponent(q) : "");
   });
   document.addEventListener("click", (e) => {
     if (e.target.closest(".lang-soon")) { toast("Urdu and Sindhi versions of the website are coming soon."); return; }
@@ -421,8 +422,8 @@ document.addEventListener("DOMContentLoaded", function () {
   var box = document.getElementById("fbNews"), N = window.DC_FB_NEWS;
   if (!box || !N) return;
   var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
-  box.innerHTML = N.slice(0, 6).map(function (n, i) {
-    return '<div class="col-md-6 col-lg-4"><article class="news-card fb-card h-100"><button type="button" class="fb-cover" data-fb="' + i + '"><img src="' + n.photos[0] + '" alt="' + esc(n.title) + '" loading="lazy"><span class="act-count"><i class="bi bi-images"></i> ' + n.photos.length + '</span></button>' +
+  box.innerHTML = N.slice(0, 8).map(function (n, i) {
+    return '<div class="col-md-6"><article class="news-card fb-card h-100"><button type="button" class="fb-cover" data-fb="' + i + '"><img src="' + n.photos[0] + '" alt="' + esc(n.title) + '" loading="lazy"><span class="act-count"><i class="bi bi-images"></i> ' + n.photos.length + '</span></button>' +
       '<div><span class="section-kicker">District Central</span><time>' + n.date + '</time><h3>' + esc(n.title) + '</h3><p>' + esc(n.text.length > 120 ? n.text.slice(0, 117).replace(/\s+\S*$/, "") + "…" : n.text) + '</p>' +
       '<button type="button" class="fb-more" data-fb="' + i + '">Read more <i class="bi bi-arrow-right"></i></button></div></article></div>';
   }).join("");
@@ -460,9 +461,13 @@ document.addEventListener("DOMContentLoaded", function () {
   var icons = { fruits: "bi-apple", vegetables: "bi-flower1", chicken: "bi-egg-fried", meat: "bi-basket", flour: "bi-bag", atta: "bi-bag", grocery: "bi-cart3", milk: "bi-cup-straw" };
   var fmt = function (d) { var m = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]; var p = d.split("-"); return +p[2] + " " + m[+p[1] - 1] + " " + p[0]; };
   document.getElementById("hpDate").textContent = "Prices notified by the Commissioner Karachi, updated " + fmt(P.updated) + ". Select a list to open it.";
-  box.innerHTML = P.lists.map(function (l) {
-    return '<a class="hp-link" href="price-list.html#price-' + l.key + '"><i class="bi ' + (icons[l.key] || "bi-tag") + '"></i><span><strong>' + l.title + "</strong><small>" + (l.standing ? "In force" : fmt(l.date)) + '</small></span><i class="bi bi-chevron-right"></i></a>';
+  var links = P.lists.map(function (l) {
+    return '<a class="hp-link" href="price-list.html#price-' + l.key + '"><i class="bi ' + (icons[l.key] || "bi-tag") + '"></i><span><strong>' + l.title + " Prices</strong><small>" + (l.standing ? "In force" : fmt(l.date)) + '</small></span><i class="bi bi-chevron-right"></i></a>';
   }).join("");
+  box.className = "hp-ticker"; box.title = "Hover or tap to stop";
+  box.innerHTML = '<div class="hp-track">' + links + links + "</div>";
+  box.addEventListener("touchstart", function () { box.classList.toggle("paused"); }, { passive: true });
+  var tab = document.createElement("a"); tab.className = "price-side-tab"; tab.href = "price-list.html"; tab.innerHTML = '<i class="bi bi-tags"></i> Today\'s Price List'; document.body.appendChild(tab);
 });
 
 /* Pages drawn by script: jump to #anchor once content exists */
