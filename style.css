@@ -2036,3 +2036,23 @@ html.protected img,html.protected video{-webkit-user-drag:none;user-drag:none;-w
 .hp-wrap>.hp-ticker{min-width:0}
 .checklist:not(.single){display:flex!important;flex-wrap:wrap;justify-content:center}.checklist:not(.single) .mini-panel{flex:1 1 300px;max-width:470px}
 #news .notice-board{position:sticky;top:120px}
+.law-home-grid{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:12px}
+.law-home-grid .dc-photo{margin:0;height:100%}.law-home-grid .dc-photo img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.law-home-grid .dc-photo:first-child{grid-column:1/-1;grid-row:span 2}
+@media(max-width:575px){.law-home-grid{grid-auto-rows:130px}}
+/* Latest News: notices + news in one 3-column grid */
+#news .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+#news .news-grid>.notice-col{grid-row:span 1}
+#news .news-grid #fbNews{display:contents}
+#news .news-grid #fbNews>div{width:auto;max-width:none;padding:0;margin:0}
+#news .notice-board{position:static!important;height:100%}
+@media(max-width:991px){#news .news-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:575px){#news .news-grid{grid-template-columns:1fr}}
+/* price bar at the very top of the home page */
+.price-topbar{display:flex;align-items:stretch;background:#f2c94c;color:#1d2b24;font-size:.88rem;position:relative;z-index:1031}
+.ptb-label{flex:none;display:flex;align-items:center;gap:6px;background:#0b5d3b;color:#fff!important;font-weight:700;padding:7px 16px;text-decoration:none}
+.ptb-ticker{flex:1;overflow:hidden}
+.ptb-track{display:flex;width:max-content;animation:hpScroll 32s linear infinite}
+.ptb-track a{color:#1d2b24;text-decoration:none;font-weight:600;padding:7px 22px;white-space:nowrap;border-right:1px solid rgba(0,0,0,.12)}
+.ptb-track a:hover{background:#ffd95e}
+.price-topbar:hover .ptb-track{animation-play-state:paused}

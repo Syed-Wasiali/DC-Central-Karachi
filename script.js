@@ -467,7 +467,11 @@ document.addEventListener("DOMContentLoaded", function () {
   box.className = "hp-ticker"; box.title = "Hover or tap to stop";
   box.innerHTML = '<div class="hp-track">' + links + links + "</div>";
   box.addEventListener("touchstart", function () { box.classList.toggle("paused"); }, { passive: true });
-  var tab = document.createElement("a"); tab.className = "price-side-tab"; tab.href = "price-list.html"; tab.innerHTML = '<i class="bi bi-tags"></i> Today\'s Price List'; document.body.appendChild(tab);
+  var names = { fruits: "Fruit", vegetables: "Vegetable", chicken: "Chicken", meat: "Meat", atta: "Flour (Atta)", grocery: "Grocery" };
+  var bits = P.lists.map(function (l) { return '<a href="price-list.html#price-' + l.key + '"><i class="bi ' + (icons[l.key] || "bi-tag") + '"></i> Check ' + (names[l.key] || l.title) + " prices</a>"; }).join("");
+  var bar = document.createElement("div"); bar.className = "price-topbar";
+  bar.innerHTML = '<a class="ptb-label" href="price-list.html"><i class="bi bi-tags-fill"></i> Today\'s Price List</a><div class="ptb-ticker"><div class="ptb-track">' + bits + bits + "</div></div>";
+  document.body.insertBefore(bar, document.body.firstChild);
 });
 
 /* Pages drawn by script: jump to #anchor once content exists */
