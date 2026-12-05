@@ -422,7 +422,7 @@ document.addEventListener("DOMContentLoaded", function () {
   var box = document.getElementById("fbNews"), N = window.DC_FB_NEWS;
   if (!box || !N) return;
   var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
-  box.innerHTML = N.slice(0, 8).map(function (n, i) {
+  box.innerHTML = N.slice(0, 7).map(function (n, i) {
     return '<div class="col-md-6"><article class="news-card fb-card h-100"><button type="button" class="fb-cover" data-fb="' + i + '"><img src="' + n.photos[0] + '" alt="' + esc(n.title) + '" loading="lazy"><span class="act-count"><i class="bi bi-images"></i> ' + n.photos.length + '</span></button>' +
       '<div><span class="section-kicker">District Central</span><time>' + n.date + '</time><h3>' + esc(n.title) + '</h3><p>' + esc(n.text.length > 120 ? n.text.slice(0, 117).replace(/\s+\S*$/, "") + "…" : n.text) + '</p>' +
       '<button type="button" class="fb-more" data-fb="' + i + '">Read more <i class="bi bi-arrow-right"></i></button></div></article></div>';
