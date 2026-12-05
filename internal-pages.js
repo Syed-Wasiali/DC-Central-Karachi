@@ -356,12 +356,7 @@
         "Every complaint is registered, assigned to the relevant branch and followed up through the Complaint Cell until it is resolved.",
         "Regular field visits to markets, public offices and service points to check service quality and resolve problems on the spot."
       ],
-      "timeline": [
-        [
-          "Achievements",
-          "Launch of the District Central digital portal, an upgraded public service desk at the DC Office, regular price monitoring drives across all sub-divisions, and structured complaint tracking through the Complaint Cell."
-        ]
-      ],
+      "timeline": [["Jul 2022", "Taimuria Library in North Nazimabad opened round the clock, the first 24-hour public library in Karachi."], ["Oct 2022", "Parking and entry fees abolished in all parks of the district."], ["Jan 2023", "Naseerabad Public Library, Block 14, F.B. Area, reopened as the second 24-hour library; five-day Chrysanthemum exhibition held."], ["Nov 2024", "Federal Ombudsman's open court held at the DC Office; market and citizen complaints resolved on the spot, and a crackdown on illegal water connections."], ["2025", "More than 300 makeshift huts removed from the Lyari River bed near Teen Hatti."], ["2026", "Commemorative Blue Plaques placed at the homes of Sadequain, Amjad Sabri, Umar Sharif and other legends of District Central."], ["Aug 2026", "Model Roads Programme launched on ten priority roads; 779 of 1,093 issues resolved by November 2026."], ["Dec 2026", "Crackdown on illegal construction with the SBCA in Gulberg, and anti-encroachment drives in every subdivision."], ["Dec 2026", "District Central digital portal launched with online complaints, tracking, price lists and officer activity pages."]],
       "announcements": true
     },
     "adc-1": {
@@ -1376,7 +1371,7 @@
         <section class="section">
           <div class="container">
             <div class="section-heading" data-aos="fade-up"><span class="section-kicker">Initiatives</span><h2>Major Initiatives</h2><p>Current priorities of this office for the residents of District Central.</p></div>
-            <div class="row g-4">${["Public Facilitation", "Price Monitoring", "Complaint Follow-up", "Field Coordination"].map((title, i) => `<div class="col-md-6 col-lg-3" data-aos="zoom-in"><article class="initiative-card"><div class="placeholder-image"><i class="bi bi-building-gear"></i></div><h3>${title}</h3><p>${(extra.initiatives || [])[i] || ""}</p><a href="initiatives.html">Read More</a></article></div>`).join("")}</div>
+            <div class="row g-4">${["Public Facilitation", "Price Monitoring", "Complaint Follow-up", "Field Coordination"].map((title, i) => `<div class="col-md-6 col-lg-3" data-aos="zoom-in"><article class="initiative-card"><a class="placeholder-image cover-photo d-block" href="${["citizen-services.html", "price-list.html", "complaint-registration.html", "initiatives.html#anti-encroachment"][i]}"><img src="${["images/gallery/dc-01.jpg", "images/activities/ac-4/g01-2.jpg", "images/gallery/dc-02.jpg", "images/activities/ac-1/a01-1.jpg"][i]}" alt="${title}" loading="lazy"></a><h3>${title}</h3><p>${(extra.initiatives || [])[i] || ""}</p><a href="initiatives.html">Read More</a></article></div>`).join("")}</div>
           </div>
         </section>
 ${((window.DC_WORK || {}).officers || {})[key] ? `        <section class="section">
@@ -1391,7 +1386,7 @@ ${((window.DC_WORK || {}).officers || {})[key] ? `        <section class="sectio
             <div class="row g-4 align-items-start">
               <div class="${(extra.timeline || []).length ? "col-lg-7" : "col-12"}" data-aos="fade-right">
                 <div class="section-heading text-start"><span class="section-kicker">Gallery</span><h2>Photo Gallery</h2></div>
-                ${((window.DC_WORK || {}).officerPhotoCat || {})[key] ? window.DC_WORK.photoGrid(window.DC_WORK.officerPhotoCat[key], 12) : `<div class="gallery-grid">${[1, 2, 3, 4, 5, 6].map(() => `<button class="placeholder-image image-zoom border-0 gallery-lightbox" type="button" aria-label="Open gallery image"><i class="bi bi-image"></i></button>`).join("")}</div>`}
+                ${((window.DC_WORK || {}).officerPhotoCat || {})[key] ? window.DC_WORK.photoGrid(window.DC_WORK.officerPhotoCat[key], 12).replace(/<\/div>$/, ((window.DC_ACTIVITIES || {})[key] || []).flatMap(([t, d, m, ps]) => ps.map((p) => [p, t])).slice(0, Math.max(0, 12 - window.DC_WORK.pick(window.DC_WORK.officerPhotoCat[key], 12).length)).map(([p, t]) => `<figure class="dc-photo"><img src="images/activities/${p}" alt="${t}" loading="lazy"><figcaption>${t}</figcaption></figure>`).join("") + "</div>") : ((window.DC_ACTIVITIES || {})[key] || []).length ? `<div class="dc-photo-grid">${window.DC_ACTIVITIES[key].flatMap(([t, d, m, ps]) => ps.map((p) => [p, t])).slice(0, 12).map(([p, t]) => `<figure class="dc-photo"><img src="images/activities/${p}" alt="${t}" loading="lazy"><figcaption>${t}</figcaption></figure>`).join("")}</div>` : `<div class="gallery-grid">${[1, 2, 3, 4, 5, 6].map(() => `<button class="placeholder-image image-zoom border-0 gallery-lightbox" type="button" aria-label="Open gallery image"><i class="bi bi-image"></i></button>`).join("")}</div>`}
               </div>
               ${(extra.timeline || []).length ? `<div class="col-lg-5" data-aos="fade-left">
                 <div class="section-heading text-start"><span class="section-kicker">Achievements</span><h2>Timeline</h2></div>

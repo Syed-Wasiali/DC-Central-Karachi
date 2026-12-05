@@ -352,6 +352,7 @@ document.addEventListener("click", function (event) {
     hfCnic: [(v) => /^\d{5}-\d{7}-\d$/.test(v), "Enter your 13-digit CNIC, e.g. 42101-1234567-1."],
     hfPhone: [(v) => /^03\d{2}-\d{7}$/.test(v), "Enter an 11-digit mobile number starting with 03, e.g. 0300-1234567."],
     hfEmail: [(v) => !v || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v), "Enter a valid email address, or leave it empty."],
+    hfCat: [(v) => !!v, "Choose the type of complaint."],
     hfSub: [(v) => !!v, "Choose your sub-division."],
     hfAddress: [(v) => v.trim().length >= 5, "Enter the street, block or a nearby landmark."],
     hfTitle: [(v) => v.trim().length >= 4, "Enter a short subject."],
@@ -440,4 +441,32 @@ document.addEventListener("DOMContentLoaded", function () {
     if (e.target.closest(".act-close") || e.target === el) { el.classList.remove("open"); document.body.style.overflow = ""; }
   });
   document.addEventListener("keydown", function (e) { var el = document.getElementById("fbBox"); if (e.key === "Escape" && el) { el.classList.remove("open"); document.body.style.overflow = ""; } });
+});
+
+/* Home complaint form: complaint types and Union Committees */
+document.addEventListener("DOMContentLoaded", function () {
+  var cat = document.getElementById("hfCat"), sub = document.getElementById("hfSub"), uc = document.getElementById("hfUc");
+  if (cat && window.DC_COMPLAINT_CATS) cat.innerHTML = '<option value="">Choose…</option>' + window.DC_COMPLAINT_CATS.map(function (c) { return '<option value="' + c.key + '">' + c.label + "</option>"; }).join("");
+  if (sub && uc) sub.addEventListener("change", function () {
+    var t = ((window.DC_DIR || {}).towns || []).filter(function (x) { return x.name === sub.value; })[0];
+    uc.innerHTML = t ? '<option value="">Choose your UC</option>' + t.ucs.map(function (u) { return "<option>UC-" + u[0] + " " + u[1] + "</option>"; }).join("") : '<option value="">Choose a sub-division first</option>';
+  });
+});
+
+/* Home: today's notified price lists */
+document.addEventListener("DOMContentLoaded", function () {
+  var box = document.getElementById("hpLinks"), P = window.DC_PRICES;
+  if (!box || !P) return;
+  var icons = { fruits: "bi-apple", vegetables: "bi-flower1", chicken: "bi-egg-fried", meat: "bi-basket", flour: "bi-bag", atta: "bi-bag", grocery: "bi-cart3", milk: "bi-cup-straw" };
+  var fmt = function (d) { var m = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]; var p = d.split("-"); return +p[2] + " " + m[+p[1] - 1] + " " + p[0]; };
+  document.getElementById("hpDate").textContent = "Prices notified by the Commissioner Karachi, updated " + fmt(P.updated) + ". Select a list to open it.";
+  box.innerHTML = P.lists.map(function (l) {
+    return '<a class="hp-link" href="price-list.html#price-' + l.key + '"><i class="bi ' + (icons[l.key] || "bi-tag") + '"></i><span><strong>' + l.title + "</strong><small>" + (l.standing ? "In force" : fmt(l.date)) + '</small></span><i class="bi bi-chevron-right"></i></a>';
+  }).join("");
+});
+
+/* Pages drawn by script: jump to #anchor once content exists */
+window.addEventListener("load", function () {
+  if (!location.hash || location.hash.length < 2) return;
+  setTimeout(function () { var el = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (el) { el.scrollIntoView({ behavior: "smooth", block: "start" }); el.classList.add("hash-flash"); } }, 350);
 });

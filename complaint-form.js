@@ -24,10 +24,10 @@
       <div class="cf-step"><h3><span>2</span> Describe the problem</h3>
         <div class="row g-3"><div class="col-12"><label class="form-label">Subject</label><input class="form-control" name="title" maxlength="160" placeholder="e.g. Garbage not collected for a week"></div>
         <div class="col-12"><label class="form-label">Details *</label><textarea class="form-control" name="description" rows="5" maxlength="5000" placeholder="What is the problem, where exactly, since when, and who is involved? You can write in English or Urdu."></textarea><div class="cf-suggest" hidden></div><div class="cf-err" data-err="description"></div></div>
-        <div class="col-md-6"><label class="form-label">Sub-division *</label><select class="form-select" name="subdivision"><option value="">Choose…</option>${SUBS.map((s) => `<option>${s}</option>`).join("")}</select><div class="cf-err" data-err="subdivision"></div></div>
+        <div class="col-12"><p class="cf-help"><i class="bi bi-info-circle"></i> <strong>Sub-division</strong> is the area under one Assistant Commissioner: District Central has five (Gulberg, Liaquatabad, Nazimabad, New Karachi and North Nazimabad). <strong>Union Committee (UC)</strong> is the smallest local government unit, a group of neighbourhoods with its own elected chairman; the list appears when you choose a sub-division. <a href="deputy-commissioner.html#union-committees" target="_blank" rel="noopener">See all UCs</a></p></div><div class="col-md-6"><label class="form-label">Sub-division *</label><select class="form-select" name="subdivision"><option value="">Choose…</option>${SUBS.map((s) => `<option>${s}</option>`).join("")}</select><div class="cf-err" data-err="subdivision"></div></div>
         <div class="col-md-6"><label class="form-label">Union Committee</label><select class="form-select" name="uc"><option value="">—</option></select></div>
         <div class="col-12"><label class="form-label">Location / address *</label><input class="form-control" name="address" maxlength="300" placeholder="Street, block, sector and a nearby landmark"><div class="cf-err" data-err="address"></div></div>
-        <div class="col-12"><label class="form-label">Photos or documents (up to 3, 5 MB each)</label><input class="form-control" type="file" name="photos[]" accept="image/jpeg,image/png,image/webp,application/pdf" multiple><div class="cf-err" data-err="photos"></div></div></div></div>
+</div></div>
       <div class="cf-step"><h3><span>3</span> Your details</h3>
         <div class="row g-3"><div class="col-md-6"><label class="form-label">Full name *</label><input class="form-control" name="name" maxlength="120" autocomplete="name"><div class="cf-err" data-err="name"></div></div>
         <div class="col-md-6"><label class="form-label">Mobile number *</label><input class="form-control" name="phone" inputmode="numeric" maxlength="12" placeholder="0300-1234567" autocomplete="tel" maxlength="11"><div class="cf-err" data-err="phone"></div></div>
@@ -42,7 +42,7 @@
   };
 
   window.trackForm = function () {
-    return `<form class="cf tf" novalidate><div class="row g-3 align-items-end"><div class="col-md-5"><label class="form-label">Reference number</label><input class="form-control" name="ref" placeholder="DCC-26-00012"></div><div class="col-md-4"><label class="form-label">Mobile number</label><input class="form-control" name="phone" inputmode="numeric" maxlength="12" placeholder="0300-1234567"></div><div class="col-md-3"><button class="btn btn-primary-gradient w-100" type="submit"><i class="bi bi-search"></i> Track</button></div></div><div class="cf-msg"></div><div class="tf-result"></div></form>`;
+    return `<form class="cf tf" novalidate><div class="tf-panel"><div class="tf-boxes"><label class="tf-box"><i class="bi bi-hash"></i><span><small>Reference number</small><input name="ref" placeholder="DCC-26-00012" autocomplete="off"></span></label><label class="tf-box"><i class="bi bi-phone"></i><span><small>Mobile number</small><input name="phone" inputmode="numeric" maxlength="12" placeholder="0300-1234567"></span></label><button class="btn tf-go" type="submit"><i class="bi bi-search"></i> Track</button></div><p class="tf-hint"><i class="bi bi-info-circle"></i> The reference number is sent to you by SMS and email when you register a complaint.</p></div><div class="cf-msg"></div><div class="tf-result"></div></form>`;
   };
   window.trackFormSection = function () {
     return `<section class="section" id="track-online"><div class="container"><div class="section-heading"><span class="section-kicker">Track Online</span><h2>Check Your Complaint Status</h2><p>Enter the reference number you received (for example DCC-26-00012) and the mobile number you gave.</p></div>
@@ -70,9 +70,6 @@
       if (!/^03\d{9}$/.test(v("phone"))) e.phone = "Enter an 11-digit mobile number starting with 03, e.g. 03001234567.";
       if (v("email") && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v("email"))) e.email = "Email address is not valid.";
       if (v("cnic") && !/^\d{5}-\d{7}-\d$/.test(v("cnic"))) e.cnic = "CNIC must be 13 digits, e.g. 42101-1234567-1.";
-      const files = form.querySelector('input[type="file"]').files;
-      if (files.length > 3) e.photos = "You can attach up to 3 files.";
-      else if ([...files].some((f) => f.size > 5 * 1048576)) e.photos = "Each file must be under 5 MB.";
       if (!form.consent.checked) e.consent = "Please confirm the information is correct.";
       for (const [k, m] of Object.entries(e)) { const el = form.querySelector(`[data-err="${k}"]`); if (el) el.textContent = m; }
       form.querySelectorAll(".form-control,.form-select").forEach((c) => c.classList.toggle("is-invalid", !!e[(c.name || "").replace("[]", "")]));

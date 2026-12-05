@@ -18,12 +18,18 @@ window.DC_ACTIVITIES = {
   ],
   [
    "Anti-encroachment operation at Dak Khana",
-   "Anti-encroachment operation conducted by MC Liaquatabad at Dak Khana.",
+   "Anti-encroachment operation at Dak Khana stop, supervised by the AC Liaquatabad with MC Liaquatabad, including a night operation.",
    "Dec 2026",
    [
     "ac-1/g02-1.jpg",
     "ac-1/g02-2.jpg",
-    "ac-1/g02-3.jpg"
+    "ac-1/g02-3.jpg",
+    "ac-1/g02-4.jpg",
+    "ac-1/g02-5.jpg",
+    "ac-1/g02-6.jpg",
+    "ac-1/g02-7.jpg",
+    "ac-1/g02-8.jpg",
+    "ac-1/g02-9.jpg"
    ]
   ],
   [
