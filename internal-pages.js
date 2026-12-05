@@ -1286,6 +1286,24 @@
           </div></section>
 `;
   }
+  const DC_VIDEOS = [["756SY5HrDDs", "Taha Saleem Unfiltered: the real challenges of a Deputy Commissioner", "BOL News · Sarkari Dialogues"], ["uFh55vKfsdU", "Deputy Commissioner Central in action", "Channel 5 · Manzar-e-Aam"], ["V8bQP_hjLKw", "District Central's real issues, beyond illegal construction", "Digital Tashakur News"], ["H_nlipSnJUY", "Crackdown on illegal construction and the portion mafia", "District Central"], ["qSOFb11EnTc", "DC Central on sealing dangerous buildings", "Dawn News"], ["z-ydUyB18pQ", "Polio campaign launched: DC Central gives drops to children", "Karachi Digital Network"], ["QQAIB26ixE0", "Taha Saleem on his work as Deputy Commissioner Central", "Voice of Nation"], ["7UYKhIaYqv8", "Deputy Commissioner Central live on K21 News", "K21 News"]];
+  const DC_SHORTS = [["Ui47NJXc-Ng", "Chaltay Phirtay with DC Central"], ["00APSM3OacE", "No hotel set-up without SOPs"], ["ArFhVz-nYtc", "On illegal portions"], ["b9Y5M6kh9JU", "Food and transport for polio workers"], ["pqhkypAUL5A", "Protecting the public is our duty"], ["MUtvs2W-1Mo", "Meeting with the Sindh Food Authority"]];
+  function mediaSection(key) {
+    if (key !== "deputy-commissioner") return "";
+    const card = ([id, t, src], short) => `<button type="button" class="yt-card${short ? " short" : ""}" data-yt="${id}" aria-label="Play: ${t}"><span class="yt-thumb"><img src="https://i.ytimg.com/vi/${id}/${short ? "hq2" : "hqdefault"}.jpg" alt="" loading="lazy"><i class="bi bi-play-fill"></i></span><span class="yt-text"><strong>${t}</strong>${src ? `<small>${src}</small>` : ""}</span></button>`;
+    return `        <section class="section" id="media"><div class="container">
+            <div class="section-heading" data-aos="fade-up"><span class="section-kicker">In the Media</span><h2>Interviews and Videos</h2><p>Interviews, talk shows and news reports on the work of the Deputy Commissioner Central. Select a video to play it here.</p></div>
+            <div class="yt-grid">${DC_VIDEOS.map((v) => card(v, false)).join("")}</div>
+            <h3 class="mt-5 mb-3">Shorts</h3>
+            <div class="yt-shorts">${DC_SHORTS.map(([id, t]) => card([id, t, ""], true)).join("")}</div>
+          </div></section>
+`;
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-yt]"); if (!b) return;
+    const th = b.querySelector(".yt-thumb"); if (!th || th.querySelector("iframe")) return;
+    th.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0" title="${b.querySelector("strong").textContent}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  });
   function activitySection(key) {
     const A = (window.DC_ACTIVITIES || {})[key]; if (!A || !A.length) return "";
     return `        <section class="section muted-section" id="field-work"><div class="container">
@@ -1401,7 +1419,7 @@ ${extra.announcements ? `        <section class="section">
             <div class="row g-4">${["Public facilitation counters remain available during office hours.", "Complaint follow-up is handled through the Complaint Cell and Control Room.", "Applicants should verify required documents before visiting service counters."].map((notice) => `<div class="col-md-4" data-aos="fade-up"><article class="news-card"><div class="news-img placeholder-image"><i class="bi bi-newspaper"></i></div><div><h3>Public Notice</h3><p>${notice}</p><a href="news.html">Read More</a></div></article></div>`).join("")}</div>
           </div>
         </section>` : ""}
-${activitySection(key)}${campaignSection(key)}${ucSection(key)}        <section class="section muted-section" id="faq"><div class="container"><div class="section-heading" data-aos="fade-up"><span class="section-kicker">Citizen Support</span><h2>Frequently Asked Questions</h2></div>${faq("officerFaq", extra.office)}</div></section>
+${activitySection(key)}${mediaSection(key)}${campaignSection(key)}${ucSection(key)}        <section class="section muted-section" id="faq"><div class="container"><div class="section-heading" data-aos="fade-up"><span class="section-kicker">Citizen Support</span><h2>Frequently Asked Questions</h2></div>${faq("officerFaq", extra.office)}</div></section>
         ${sharedSupport()}
       </main>${siteFooter()}${lightbox()}`;
   }
