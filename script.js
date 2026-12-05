@@ -414,3 +414,30 @@ document.addEventListener("DOMContentLoaded", function () {
     if ((mod && ["s", "p", "u"].indexOf(k) > -1) || (mod && e.shiftKey && ["i", "j", "c"].indexOf(k) > -1) || k === "f12") e.preventDefault();
   });
 })();
+
+/* Home: latest news from the DC Central Facebook page, with a photo viewer */
+document.addEventListener("DOMContentLoaded", function () {
+  var box = document.getElementById("fbNews"), N = window.DC_FB_NEWS;
+  if (!box || !N) return;
+  var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  box.innerHTML = N.slice(0, 6).map(function (n, i) {
+    return '<div class="col-md-6 col-lg-4"><article class="news-card fb-card h-100"><button type="button" class="fb-cover" data-fb="' + i + '"><img src="' + n.photos[0] + '" alt="' + esc(n.title) + '" loading="lazy"><span class="act-count"><i class="bi bi-images"></i> ' + n.photos.length + '</span></button>' +
+      '<div><span class="section-kicker">District Central</span><time>' + n.date + '</time><h3>' + esc(n.title) + '</h3><p>' + esc(n.text.length > 120 ? n.text.slice(0, 117).replace(/\s+\S*$/, "") + "…" : n.text) + '</p>' +
+      '<button type="button" class="fb-more" data-fb="' + i + '">Read more <i class="bi bi-arrow-right"></i></button></div></article></div>';
+  }).join("");
+  function open(i) {
+    var n = N[i], el = document.getElementById("fbBox");
+    if (!el) { el = document.createElement("div"); el.id = "fbBox"; el.className = "act-box"; document.body.appendChild(el); }
+    el.innerHTML = '<div class="act-dialog" role="dialog" aria-modal="true" aria-label="' + esc(n.title) + '"><button type="button" class="act-close" aria-label="Close"><i class="bi bi-x-lg"></i></button><div class="act-main"><img src="' + n.photos[0] + '" alt="' + esc(n.title) + '"></div><div class="act-side"><span class="section-kicker">' + n.date + '</span><h3>' + esc(n.title) + '</h3><p style="white-space:pre-line">' + esc(n.text) + '</p><div class="act-thumbs">' +
+      n.photos.map(function (p, j) { return '<img src="' + p + '" class="' + (j ? "" : "on") + '" alt="Photo ' + (j + 1) + '">'; }).join("") + '</div><a class="btn btn-outline-primary btn-sm mt-3" href="' + n.link + '" target="_blank" rel="noopener"><i class="bi bi-facebook"></i> View post on Facebook</a></div></div>';
+    el.classList.add("open"); document.body.style.overflow = "hidden";
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-fb]"); if (b) { open(+b.dataset.fb); return; }
+    var el = document.getElementById("fbBox"); if (!el || !el.classList.contains("open")) return;
+    var th = e.target.closest(".act-thumbs img");
+    if (th) { el.querySelector(".act-main img").src = th.src; el.querySelectorAll(".act-thumbs img").forEach(function (x) { x.classList.toggle("on", x === th); }); return; }
+    if (e.target.closest(".act-close") || e.target === el) { el.classList.remove("open"); document.body.style.overflow = ""; }
+  });
+  document.addEventListener("keydown", function (e) { var el = document.getElementById("fbBox"); if (e.key === "Escape" && el) { el.classList.remove("open"); document.body.style.overflow = ""; } });
+});
