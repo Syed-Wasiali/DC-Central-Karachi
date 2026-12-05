@@ -1352,13 +1352,37 @@
           </div></section>
 `;
   }
+  const OFFICER_BANNERS = ["deputy-commissioner", "adc-1", "adc-2", "ac-1", "ac-2", "ac-3", "ac-4", "ac-5", "mukhtiarkar-liaquatabad", "mukhtiarkar-nazimabad", "superintendent-revenue"];
+
+  function officerBanner(key, page) {
+    if (!OFFICER_BANNERS.includes(key)) return "";
+    const name = (officerContent[key] || {}).name || page.title;
+    return `
+      <div class="breadcrumb-band">
+        <div class="container">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+              ${page.parent ? `<li class="breadcrumb-item"><a href="${page.parent.href}">${page.parent.label}</a></li>` : ""}
+              <li class="breadcrumb-item active" aria-current="page">${page.title}</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+      <section class="officer-banner">
+        <h1 class="visually-hidden">${name}, ${page.designation || page.title}</h1>
+        <img src="images/banners/${key}.jpg" alt="${name}, ${page.designation || page.title}" width="1600" height="420">
+        <div class="ob-cap"><strong>${name}</strong><span>${page.designation || page.title}</span></div>
+      </section>`;
+  }
+
   function officerMain(page) {
     const key = Object.keys(officerPages).find((item) => officerPages[item] === page);
     const content = officerContent[key] || {};
     const extra = officerExtra[key] || officerExtraMore[key] || {};
     const roles = content.roles || ["Administrative Leadership", "District Governance", "Public Services", "Law & Order Coordination", "Revenue Administration", "Development Oversight", "Citizen Welfare", "Disaster Management"];
     return `
-      ${siteHeader()}<main>${pageHero(page)}
+      ${siteHeader()}<main>${officerBanner(key, page) || pageHero(page)}
         <!-- Content sourced from: content/DC OFFICE CONTENT.docx; content/Functions and Powers of Deputy Commissioner.docx; content/Functions and Powers of Deputy Commissioner, ADC, AC, Mukhtiarkar.docx -->
         <section class="section">
           <div class="container">
