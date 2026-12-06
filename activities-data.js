@@ -245,6 +245,18 @@ window.DC_ACTIVITIES = {
  ],
  "ac-4": [
   [
+   "Price checking by AC North Nazimabad",
+   "Price checking is being carried out by AC North Nazimabad.",
+   "Dec 2026",
+   [
+    "ac-4/20261206-4-1.jpg",
+    "ac-4/20261206-4-2.jpg",
+    "ac-4/20261206-4-3.jpg",
+    "ac-4/20261206-4-4.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0MLG5G8wNo2RpiFxMECrPkVV4hJ9erdpyFhprcWJ4SHaLcMppLxB7TnnYU4RUHKUUl"
+  ],
+  [
    "Price checking",
    "Price checking continues in SD North Nazimabad.",
    "Dec 2026",
@@ -543,6 +555,18 @@ window.DC_ACTIVITIES = {
   ]
  ],
  "ac-3": [
+  [
+   "Anti-encroachment operation at Ibn e Sina Road and Nawab Siddique Ali Khan Road",
+   "AC Nazimabad conducted an anti-encroachment operation at Ibn e Sina Road and Nawab Siddique Ali Khan Road. 5 shops were sealed, and 3 individuals were arrested.",
+   "Dec 2026",
+   [
+    "ac-3/20261206-1-1.jpg",
+    "ac-3/20261206-1-2.jpg",
+    "ac-3/20261206-1-3.jpg",
+    "ac-3/20261206-1-4.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0Ry2Uufhdfugo1T1GajKSijPVQqqZtyVzCSxmrrTSxWdeNwrEqCPQFbAMK2N7S9JUl"
+  ],
   [
    "Anti-encroachment drive, Metric Board Office to Adeeb Rizvi Road",
    "An anti-encroachment drive was conducted from Metric Board Office to Adeeb Rizvi Road. 8 thellas, 12 batteries, 10 weighing scales and other items were confiscated, and a premises used as parking for about 35 thellas was sealed. Confiscated fruit was handed over to Saylani for distribution. Three people were arrested and an FIR was lodged at Police Station Paposh.",
