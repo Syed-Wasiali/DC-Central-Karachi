@@ -236,7 +236,7 @@
       ]
     },
     "mukhtiarkar-gulberg": {
-      "photo": null,
+      "photo": "Piyas Ali Pitafi.jpg",
       "office": "the Mukhtiarkar office Gulberg",
       "roleText": [
         "Maintains the record of rights and land records for Gulberg.",
@@ -1352,7 +1352,7 @@
           </div></section>
 `;
   }
-  const OFFICER_BANNERS = ["deputy-commissioner", "adc-1", "adc-2", "ac-1", "ac-2", "ac-3", "ac-4", "ac-5", "mukhtiarkar-liaquatabad", "mukhtiarkar-nazimabad", "superintendent-revenue"];
+  const OFFICER_BANNERS = ["deputy-commissioner", "adc-1", "adc-2", "ac-1", "ac-2", "ac-3", "ac-4", "ac-5", "mukhtiarkar-liaquatabad", "mukhtiarkar-gulberg", "mukhtiarkar-nazimabad", "superintendent-revenue"];
 
   function officerBanner(key, page) {
     if (!OFFICER_BANNERS.includes(key)) return "";
