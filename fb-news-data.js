@@ -2,6 +2,106 @@
 window.DC_FB_PAGE = "https://www.facebook.com/deputycommissionerCentral";
 window.DC_FB_NEWS = [
  {
+  "title": "Anti-encroachment drive at Block H with TMC North Nazimabad",
+  "text": "Anti Encroachment drive was carried out with the assistance of TMC North Nazimabad at block H. Pushcarts and cabins were removed",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261206-1-1.jpg",
+   "images/fb-news/20261206-1-2.jpg",
+   "images/fb-news/20261206-1-3.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0ZvmSqnMrf6JpwafMd2Lz14RzYoMdX1kFqg8Nq2SXZg9XsHZhy4WnNUdMrwGKmrTyl"
+ },
+ {
+  "title": "Cleanliness and sanitation arrangements around KMDU for the convocation",
+  "text": "Proper cleanliness and sanitation arrangements are being ensured around KMDU on the occasion of the Convocation. Debris and waste material have been removed to ensure clean environment",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261206-2-1.jpg",
+   "images/fb-news/20261206-2-2.jpg",
+   "images/fb-news/20261206-2-3.jpg",
+   "images/fb-news/20261206-2-4.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02gHgF3wKHRD2sb5FghrMxzMui9npYRHznAJcoDCQ5tsvQdJ8jyMDzx9ELRZ4sdHXql"
+ },
+ {
+  "title": "Price control and fine on flour (atta) at Karimabad Market",
+  "text": "Price control and imposition of fine on atta at Karimabad Market",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261206-3-1.jpg",
+   "images/fb-news/20261206-3-2.jpg",
+   "images/fb-news/20261206-3-3.jpg",
+   "images/fb-news/20261206-3-4.jpg",
+   "images/fb-news/20261206-3-5.jpg",
+   "images/fb-news/20261206-3-6.jpg",
+   "images/fb-news/20261206-3-7.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0xeH4zmUxWYTkW1iN4e7GDHmmpyqD25HHurn2NkbS8uEEfDE3qQrH8oZU8KTGf6osl"
+ },
+ {
+  "title": "Price checking by AC North Nazimabad",
+  "text": "Price checking is being carried out by AC North Nazimabad",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261206-4-1.jpg",
+   "images/fb-news/20261206-4-2.jpg",
+   "images/fb-news/20261206-4-3.jpg",
+   "images/fb-news/20261206-4-4.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0MLG5G8wNo2RpiFxMECrPkVV4hJ9erdpyFhprcWJ4SHaLcMppLxB7TnnYU4RUHKUUl"
+ },
+ {
+  "title": "AC Nazimabad anti-encroachment operation at Ibn e Sina Road; 5 shops sealed",
+  "text": "AC Nazimabad conducted anti encroachment operation at Ibn e Sina Road and Nawab Siddique Ali Khan Road. 5 shops were sealed, and 3 individuals were arrested.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261206-5-1.jpg",
+   "images/fb-news/20261206-5-2.jpg",
+   "images/fb-news/20261206-5-3.jpg",
+   "images/fb-news/20261206-5-4.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0Ry2Uufhdfugo1T1GajKSijPVQqqZtyVzCSxmrrTSxWdeNwrEqCPQFbAMK2N7S9JUl"
+ },
+ {
+  "title": "SBCA crackdown continues against illegal constructions in District Central",
+  "text": "Crackdown continues against illegal constructions in District Central by SBCA\nDated: 05/12/2026\n1. Plot # 2K, 3/3, Nazimabad\n2. Plot # 1A, 2/1, Nazimabad",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261206-6-1.jpg",
+   "images/fb-news/20261206-6-2.jpg",
+   "images/fb-news/20261206-6-3.jpg",
+   "images/fb-news/20261206-6-4.jpg",
+   "images/fb-news/20261206-6-5.jpg",
+   "images/fb-news/20261206-6-6.jpg",
+   "images/fb-news/20261206-6-7.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02LbLev2ngg283eDNcVDr6ScnJF3mtje3qd2fohfxo4wXqFYQvkXfjAMmucdy6w1Sul"
+ },
+ {
+  "title": "Khuli Kachehri held with residents welfare associations of District Central",
+  "text": "As part of the community engagement initiative of Deputy Commissioner Karachi Central, a khuli Kachehri was held with residents welfare associations of District Central. Residents from various blocks of Subdivisions New Karachi, Nazimabad, North Nazimabad and Gulberg participated and discussed security related concerns, the ongoing security initiative and ways to strengthen coordination between residents associations and the district administration.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261206-7-1.jpg",
+   "images/fb-news/20261206-7-2.jpg",
+   "images/fb-news/20261206-7-3.jpg",
+   "images/fb-news/20261206-7-4.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02F8rBYhZpFyneqh48RggaZCWw29WTgMxHcWT6Xn7gSKYfbCLHr4eag88XYwgKARYtl"
+ },
+ {
+  "title": "AC New Karachi visits Blessing Flour Mill, flour auctioned at notified rates",
+  "text": "AC New Karachi visited blessing flour Mill and auctioned flour on the notified rates",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261205-1-1.jpg",
+   "images/fb-news/20261205-1-2.jpg",
+   "images/fb-news/20261205-1-3.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02GZjrXm3rjMkZiAg36gETphNpXnvzFq4KEQVXZ54AqCKfRZnNTdmsZK79CpPeiuFEl"
+ },
+ {
   "title": "Anti-encroachment operation at Karimabad, Gulberg",
   "text": "AC Gulberg led Anti-encroachment operation at Karimabad",
   "date": "December 2026",
@@ -11,6 +111,41 @@ window.DC_FB_NEWS = [
    "images/fb-news/n01-3.jpg"
   ],
   "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0U5n5kEPDKRDLRohx1wAcLV7jadt5cCNYb29iE27my49EPm4ytdPYPXN1UE2YffJHl"
+ },
+ {
+  "title": "AC North Nazimabad carries out price checking in the subdivision",
+  "text": "AC North Nazimabad carried out Price checking in the subdivision",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261205-2-1.jpg",
+   "images/fb-news/20261205-2-2.jpg",
+   "images/fb-news/20261205-2-3.jpg",
+   "images/fb-news/20261205-2-4.jpg",
+   "images/fb-news/20261205-2-5.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02K7Ayt8JWBvjXej2HErF9Wf4sqBZNFKSLHnkthmJiGVz4BYcH348FEDnr35qQ3vaul"
+ },
+ {
+  "title": "AC Nazimabad conducts price checking at Nazimabad No 2",
+  "text": "AC Nazimabad conducted Price Checking at Nazimabad No 2",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261205-3-1.jpg",
+   "images/fb-news/20261205-3-2.jpg",
+   "images/fb-news/20261205-3-3.jpg",
+   "images/fb-news/20261205-3-4.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0tLx6cqnPCisipVFV5b9rfhWY6j1boB6W3oe6paZCP7HrwF2YZqUjGemLwFMN1Twsl"
+ },
+ {
+  "title": "Meeting with retailer association on maintaining flour prices",
+  "text": "Meeting was conducted with retailer association for maintaining prices of Flour in market",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261205-4-1.jpg",
+   "images/fb-news/20261205-4-2.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0Cnmr3Q4nwfFgzfFFCrF7Rujws6v9bMbftfmpmwWm7V9GCwtCqJonRmauJPaQ3WCgl"
  },
  {
   "title": "MC Gulberg's anti-encroachment operations from Gulberg Chowrangi to Cafe Piyala, Karimabad and Shahrah-e-Pakistan",
