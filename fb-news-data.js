@@ -2,6 +2,34 @@
 window.DC_FB_PAGE = "https://www.facebook.com/deputycommissionerCentral";
 window.DC_FB_NEWS = [
  {
+  "title": "SBCA crackdown on illegal constructions in Nazimabad, FIRs registered",
+  "text": "Crackdown continues against illegal constructions in District Central by SBCA\nDated: 06/12/2026\n1. Plot # 1G, 5/20, Nazimabad (FIR Registered in PS Rizvia)\n2. Plot # 1-H, 1/11, Nazimabad (FIR Registered in PS Rizvia)",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261207-1-1.jpg",
+   "images/fb-news/20261207-1-2.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0VTHSjUkSh7kGj7HGn5S72kzH3Dyxx5ocWDMBDanrp6mLPdLGduxwY4DTsJrxWf4yl"
+ },
+ {
+  "title": "Sindh Cultural Day celebrated at the DC Office, Karachi Central",
+  "text": "On the directions of Deputy Commissioner, Karachi Central, Sindh Cultural Day was celebrated at the DC Office with great enthusiasm. The event highlighted the rich culture, traditions and unity of our province, with the participation of schoolchildren, Rescue 1122 and Assistant Commissioners of all subdivisions. The celebration reflected our shared heritage.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261207-2-1.jpg",
+   "images/fb-news/20261207-2-2.jpg",
+   "images/fb-news/20261207-2-3.jpg",
+   "images/fb-news/20261207-2-4.jpg",
+   "images/fb-news/20261207-2-5.jpg",
+   "images/fb-news/20261207-2-6.jpg",
+   "images/fb-news/20261207-2-7.jpg",
+   "images/fb-news/20261207-2-8.jpg",
+   "images/fb-news/20261207-2-9.jpg",
+   "images/fb-news/20261207-2-10.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0nTLne8cT6krtDHeJhXhgR3QDQFhWsHwAjZ2BJGuiejVpNewDYgdSias6Xm97rz2Dl"
+ },
+ {
   "title": "Anti-encroachment drive at Block H with TMC North Nazimabad",
   "text": "Anti Encroachment drive was carried out with the assistance of TMC North Nazimabad at block H. Pushcarts and cabins were removed",
   "date": "December 2026",
