@@ -2,6 +2,65 @@
 window.DC_FB_PAGE = "https://www.facebook.com/deputycommissionerCentral";
 window.DC_FB_NEWS = [
  {
+  "title": "MC Gulberg leads anti-encroachment drive at Hussainabad, Azizabad and Khatam-e-Nabuwwat Chowk",
+  "text": "MC Gulberg led Anti-encroachment drive at Hussainabad, Azizabad and Khatam e nubawat chowk",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261209-1-1.jpg",
+   "images/fb-news/20261209-1-2.jpg",
+   "images/fb-news/20261209-1-3.jpg",
+   "images/fb-news/20261209-1-4.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0Dx3q2RBU1wws8RyfJitzU62hWQKujY7s2cp2V8BnadVPN7ZZVjXpXZMnPG585pM6l"
+ },
+ {
+  "title": "AC North Nazimabad orders illegal cattle enclosure in Block B relocated after portal complaints",
+  "text": "Following residents' complaints through the Commissioner Karachi Portal, AC North Nazimabad visited Block B and directed the owners to relocate the illegal cattle enclosure to a designated area to prevent inconvenience to residents.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261209-2-1.jpg",
+   "images/fb-news/20261209-2-2.jpg",
+   "images/fb-news/20261209-2-3.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02ukCo8ac3gB3ztPNxvaL6V8arT2NvWca6kV3MGmBvF63yCjKNijV45Q1LSFcp5uUFl"
+ },
+ {
+  "title": "Anti-encroachment drives at 5,000 Road and 5-G, New Karachi with KMC and TMC New Karachi",
+  "text": "Anti-encroachment drives were carried out at 5,000 Road in coordination with KMC and at 5-G, New Karachi, in collaboration with TMC New Karachi.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261209-3-1.jpg",
+   "images/fb-news/20261209-3-2.jpg",
+   "images/fb-news/20261209-3-3.jpg",
+   "images/fb-news/20261209-3-4.jpg",
+   "images/fb-news/20261209-3-5.jpg",
+   "images/fb-news/20261209-3-6.jpg",
+   "images/fb-news/20261209-3-7.jpg",
+   "images/fb-news/20261209-3-8.jpg",
+   "images/fb-news/20261209-3-9.jpg",
+   "images/fb-news/20261209-3-10.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02NDUsW9D1xrW8iLF4wnUn4uCtY9upzhX86ZhVD9F2DjvtAeWQibShiMEmnoCXEfi7l"
+ },
+ {
+  "title": "SBCA crackdown on illegal constructions in Nazimabad and Gulberg (7 December)",
+  "text": "Crackdown continues against illegal constructions in District Central by SBCA \nDated: 07/12/2026\n1. Plot # 1G, 5/20, Nazimabad \n2. Plot # 1H, 1/11, Nazimabad \n3. Plot # R-1014, Block-14, Gulberg \n4. Plot # 2H, 9/5, Nazimabad",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261207-3-1.jpg",
+   "images/fb-news/20261207-3-2.jpg",
+   "images/fb-news/20261207-3-3.jpg",
+   "images/fb-news/20261207-3-4.jpg",
+   "images/fb-news/20261207-3-5.jpg",
+   "images/fb-news/20261207-3-6.jpg",
+   "images/fb-news/20261207-3-7.jpg",
+   "images/fb-news/20261207-3-8.jpg",
+   "images/fb-news/20261207-3-9.jpg",
+   "images/fb-news/20261207-3-10.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid024XtXatVVeQds9z43FXq9jQju5PiLjoBh1VY2XVFLuhL1TbAa4e4iqauBwpFGd2kRl"
+ },
+ {
   "title": "SBCA crackdown on illegal constructions in Nazimabad, FIRs registered",
   "text": "Crackdown continues against illegal constructions in District Central by SBCA\nDated: 06/12/2026\n1. Plot # 1G, 5/20, Nazimabad (FIR Registered in PS Rizvia)\n2. Plot # 1-H, 1/11, Nazimabad (FIR Registered in PS Rizvia)",
   "date": "December 2026",
