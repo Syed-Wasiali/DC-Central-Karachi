@@ -2,6 +2,30 @@
 window.DC_ACTIVITIES = {
  "ac-1": [
   [
+   "Price inspection at Dak Khana",
+   "AC Liaqutabad carried out price inspection at Dak Khana",
+   "Dec 2026",
+   [
+    "ac-1/20261210-1-1.jpg",
+    "ac-1/20261210-1-2.jpg",
+    "ac-1/20261210-1-3.jpg",
+    "ac-1/20261210-1-4.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02JHtRjnLhF2uC6w8WFNu966Pg3YNyHpVr5WC7yVk5ypTjgWgug1zbMp57HGDzf3Qml"
+  ],
+  [
+   "Anti-encroachment drive from Teen Hatti bridge to Dak Khana stop",
+   "AC Liaqutabad alongwith Municipal Commissioner Liaqutabad conducted Anti-encroachment drive from teen hatti bridge to Dak Khana stop",
+   "Dec 2026",
+   [
+    "ac-1/20261210-2-1.jpg",
+    "ac-1/20261210-2-2.jpg",
+    "ac-1/20261210-2-3.jpg",
+    "ac-1/20261210-2-4.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0bR9upGZ6CJUdRypVuXHYSvuUKem1hCi7hrDj5HN9CcpnXUcZSjEgLfjaxWGRzPgXl"
+  ],
+  [
    "Court-ordered removal of hard encroachment, B-1 Area",
    "On the orders of the honourable court, hard encroachment removed at B-1 Area, Ibrahim Bakery Street.",
    "Dec 2026",
@@ -245,6 +269,17 @@ window.DC_ACTIVITIES = {
  ],
  "ac-4": [
   [
+   "Anti-encroachment drive at Block-M",
+   "Anti Encroachment drive was carried by AC North Nazimabad with the assistance of TMC North Nazimabad at Block-M.",
+   "Dec 2026",
+   [
+    "ac-4/20261210-1-1.jpg",
+    "ac-4/20261210-1-2.jpg",
+    "ac-4/20261210-1-3.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0HoGuUfrobuFqaM8YxsK6Ji43gv4KPS2CZuJFrvqsVUGSmavH8VdhNnWmdY791v5vl"
+  ],
+  [
    "Price checking by AC North Nazimabad",
    "Price checking is being carried out by AC North Nazimabad.",
    "Dec 2026",
@@ -388,6 +423,17 @@ window.DC_ACTIVITIES = {
   ]
  ],
  "ac-5": [
+  [
+   "Coordination meeting for upcoming polio campaign",
+   "AC New Karachi held coordination meeting for upcoming Polio Campaign",
+   "Dec 2026",
+   [
+    "ac-5/20261210-1-1.jpg",
+    "ac-5/20261210-1-2.jpg",
+    "ac-5/20261210-1-3.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0EsnFN8WamrgUknfDcaDJHzk49LrXHN3h3Pg5A6yweGtFvwv5RYbQWQKfiLD4FbH5l"
+  ],
   [
    "Visit to Blessing Flour Mill",
    "Visited Blessing Flour Mill and auctioned flour at the notified rates.",
@@ -555,6 +601,16 @@ window.DC_ACTIVITIES = {
   ]
  ],
  "ac-3": [
+  [
+   "Meeting with Residents Association of Nazimabad No. 5",
+   "Assistant Commissioner Nazimabad held a meeting with the Residents Association of Nazimabad No. 5, attended by the Municipal Commissioner, SHO, XEN Water Board, and a representative of the Sindh Solid Waste Management Board. The meeting focused on addressing residents civic issues through prompt coordination and effective action, along with strengthening the ongoing security initiative to ensure a safer, cleaner, and better-managed neighbourhood. All relevant departments were urged to work collaboratively for the timely resolution of public grievances.",
+   "Dec 2026",
+   [
+    "ac-3/20261210-1-1.jpg",
+    "ac-3/20261210-1-2.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02j6WfRXTrf2hKU6jfApzTxh7p5AvcRovxTcPZsQgkFNAqQLo1yy9kNm5BcxoWjGDfl"
+  ],
   [
    "Anti-encroachment operation at Ibn e Sina Road and Nawab Siddique Ali Khan Road",
    "AC Nazimabad conducted an anti-encroachment operation at Ibn e Sina Road and Nawab Siddique Ali Khan Road. 5 shops were sealed, and 3 individuals were arrested.",
