@@ -269,6 +269,18 @@ window.DC_ACTIVITIES = {
  ],
  "ac-4": [
   [
+   "Meeting with UC Chairmen and Secretaries on polio campaign",
+   "AC North Nazimabad presided over a meeting with UC Chairmen and Secretaries regarding the upcoming Polio campaign NID, December 12 to 18, 2026.",
+   "Dec 2026",
+   [
+    "ac-4/20261211-2-1.jpg",
+    "ac-4/20261211-2-2.jpg",
+    "ac-4/20261211-2-3.jpg",
+    "ac-4/20261211-2-4.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid036HzxUPui5eEsNESA2cg5m84Vruu1MHBFJzfmMSsn7HZeX5r7HeWLqUBewXG4c7yrl"
+  ],
+  [
    "Anti-encroachment drive at Block-M",
    "Anti Encroachment drive was carried by AC North Nazimabad with the assistance of TMC North Nazimabad at Block-M.",
    "Dec 2026",
@@ -601,6 +613,19 @@ window.DC_ACTIVITIES = {
   ]
  ],
  "ac-3": [
+  [
+   "Meeting with residents of Nazimabad No. 3",
+   "AC Nazimabad held a meeting with residents of Nazimabad No. 3 and relevant officials to address civic and security concerns, strengthen community policing, and promote effective coordination between residents and the district administration.",
+   "Dec 2026",
+   [
+    "ac-3/20261211-1-1.jpg",
+    "ac-3/20261211-1-2.jpg",
+    "ac-3/20261211-1-3.jpg",
+    "ac-3/20261211-1-4.jpg",
+    "ac-3/20261211-1-5.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0LejDrwvTvWah1u3dCGqogznKE3CTSnGF141mcYGVgQ1uH5dbf8qk1TFW5jM3K6Czl"
+  ],
   [
    "Meeting with Residents Association of Nazimabad No. 5",
    "Assistant Commissioner Nazimabad held a meeting with the Residents Association of Nazimabad No. 5, attended by the Municipal Commissioner, SHO, XEN Water Board, and a representative of the Sindh Solid Waste Management Board. The meeting focused on addressing residents civic issues through prompt coordination and effective action, along with strengthening the ongoing security initiative to ensure a safer, cleaner, and better-managed neighbourhood. All relevant departments were urged to work collaboratively for the timely resolution of public grievances.",
