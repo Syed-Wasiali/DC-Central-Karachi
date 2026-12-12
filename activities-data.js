@@ -269,6 +269,18 @@ window.DC_ACTIVITIES = {
  ],
  "ac-4": [
   [
+   "Anti-encroachment drive at Jan Plaza",
+   "Anti-encroachment drive was carried out by AC North Nazimabad with assistance of TMC North Nazimabad at Jan Plaza",
+   "Dec 2026",
+   [
+    "ac-4/20261212-1-1.jpg",
+    "ac-4/20261212-1-2.jpg",
+    "ac-4/20261212-1-3.jpg",
+    "ac-4/20261212-1-4.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02PVrW4dTjs9jH1sXTNe524fz8UUQzpkWPAdMixWxUt34zHHs88py8oiC9o7zHh6asl"
+  ],
+  [
    "Meeting with UC Chairmen and Secretaries on polio campaign",
    "AC North Nazimabad presided over a meeting with UC Chairmen and Secretaries regarding the upcoming Polio campaign NID, December 12 to 18, 2026.",
    "Dec 2026",
