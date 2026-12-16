@@ -448,6 +448,15 @@ window.DC_ACTIVITIES = {
  ],
  "ac-5": [
   [
+   "Computer lab established at Mujeeb un Nisa School",
+   "Assistant Commissioner New Karachi established a computer lab at Mujeeb un nisa school, providing students with opportunities to learn, explore, and grow in the world of technology. Building digital skills, empowering young minds, and shaping tomorrow!",
+   "Dec 2026",
+   [
+    "ac-5/20261216-1-1.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid07M44Sn5kn99y1dZQTaGhG1iZXukpZoeE7u7b4sdRP6wY6R2TMLaH5yvGPzhNRDHfl"
+  ],
+  [
    "Coordination meeting for upcoming polio campaign",
    "AC New Karachi held coordination meeting for upcoming Polio Campaign",
    "Dec 2026",
