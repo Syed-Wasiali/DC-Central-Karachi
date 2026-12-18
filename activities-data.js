@@ -281,6 +281,16 @@ window.DC_ACTIVITIES = {
  ],
  "ac-4": [
   [
+   "Result announcement ceremony at Government Girls Hyderi Lower Secondary School, Arafat Town",
+   "AC North Nazimabad attended the result announcement ceremony at Government Girls Hyderi Lower Secondary School, Arafat Town, and appreciated the efforts of students and teachers.",
+   "Dec 2026",
+   [
+    "ac-4/20261219-1-1.jpg",
+    "ac-4/20261219-1-2.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0DHioSsJgPiFb8xVpy5Lg8o4gFqP7ZR8RjfE6A1ogU8WnwBt41Ra1Z8ff2devL1Ujl"
+  ],
+  [
    "Anti-encroachment drive at Jan Plaza",
    "Anti-encroachment drive was carried out by AC North Nazimabad with assistance of TMC North Nazimabad at Jan Plaza",
    "Dec 2026",
@@ -646,6 +656,17 @@ window.DC_ACTIVITIES = {
   ]
  ],
  "ac-3": [
+  [
+   "Inspection of Mallick Medical Centre",
+   "AC Nazimabad conducted an inspection at Mallick Medical Centre, during which polio markers and vaccine were recovered. The vaccination room and NICU were sealed through the Sindh Healthcare Commission (SHC), and one individual was arrested for further legal proceedings.",
+   "Dec 2026",
+   [
+    "ac-3/20261219-1-1.jpg",
+    "ac-3/20261219-1-2.jpg",
+    "ac-3/20261219-1-3.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02arWCg32RR79gnpCxyZdGNoQuSDTRNX53pC6DeE3tetW3QYVP6qzb9KFpcFgKo81Bl"
+  ],
   [
    "Traffic awareness session at Jinnah Government College",
    "AC Nazimabad in collaboration with Traffic Police, organised a traffic awareness session for students of Jinnah Government College. DC Central attended as the Chief Guest, while TMC officials participated as distinguished guests. The session aimed to promote traffic awareness and responsible road behaviour among students.",
