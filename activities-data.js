@@ -187,6 +187,18 @@ window.DC_ACTIVITIES = {
  ],
  "ac-2": [
   [
+   "Warning against encroachments at Karimabad Chowrangi",
+   "AC Gulberg visited Karimabad Chowrangi and warned shopkeepers’ associations against encroachments, roadside parking, and facilitating illegal patharas, directing strict compliance with zero-tolerance enforcement.",
+   "Dec 2026",
+   [
+    "ac-2/20261218-1-1.jpg",
+    "ac-2/20261218-1-2.jpg",
+    "ac-2/20261218-1-3.jpg",
+    "ac-2/20261218-1-4.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0UbvjoAZipbZ8FixyncV7kdrAwQyFZR36ibv1Muxyg7GdWSWFcbHRwtf3PSHgV4SSl"
+  ],
+  [
    "Soft anti-encroachment at Karimabad",
    "Soft anti-encroachment at Karimabad.",
    "Dec 2026",
@@ -634,6 +646,17 @@ window.DC_ACTIVITIES = {
   ]
  ],
  "ac-3": [
+  [
+   "Traffic awareness session at Jinnah Government College",
+   "AC Nazimabad in collaboration with Traffic Police, organised a traffic awareness session for students of Jinnah Government College. DC Central attended as the Chief Guest, while TMC officials participated as distinguished guests. The session aimed to promote traffic awareness and responsible road behaviour among students.",
+   "Dec 2026",
+   [
+    "ac-3/20261218-1-1.jpg",
+    "ac-3/20261218-1-2.jpg",
+    "ac-3/20261218-1-3.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0qqGiMUqk2k1XmsnbYZsQewtwcpTjEcWkZPHY4rjSY5ATVUfianWsyhhRt2wmVvpJl"
+  ],
   [
    "Meeting with residents of Nazimabad No. 3",
    "AC Nazimabad held a meeting with residents of Nazimabad No. 3 and relevant officials to address civic and security concerns, strengthen community policing, and promote effective coordination between residents and the district administration.",
