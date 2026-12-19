@@ -1,7 +1,7 @@
 /* Official price lists notified by the Commissioner Karachi (Bureau of Supply & Prices).
    Source: https://www.facebook.com/profile.php?id=100064389264299 – updated automatically. */
 window.DC_PRICES = {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "source": "https://www.facebook.com/profile.php?id=100064389264299",
  "lists": [
   {
