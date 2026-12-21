@@ -187,6 +187,32 @@ window.DC_ACTIVITIES = {
  ],
  "ac-2": [
   [
+   "Meeting with Residents’ Association, Block 14, Gulberg",
+   "AC Gulberg conducted meeting with Residents’ Association, Block 14, Gulberg.",
+   "Dec 2026",
+   [
+    "ac-2/20261222-1-1.jpg",
+    "ac-2/20261222-1-2.jpg",
+    "ac-2/20261222-1-3.jpg",
+    "ac-2/20261222-1-4.jpg",
+    "ac-2/20261222-1-5.jpg",
+    "ac-2/20261222-1-6.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02ZisTMAzGptU19scW3DRpyGzjCfH9bkHEqChusZBTzL8b2Vg7P9k48zFQPUm9jHhhl"
+  ],
+  [
+   "Anti-encroachment drive and road clearance at Karimabad Chowrangi",
+   "Under the supervision of AC Gulberg, Anti Encroachment drive and Road Clearance carried out at Karimabad Chowrangi.",
+   "Dec 2026",
+   [
+    "ac-2/20261222-2-1.jpg",
+    "ac-2/20261222-2-2.jpg",
+    "ac-2/20261222-2-3.jpg",
+    "ac-2/20261222-2-4.jpg"
+   ],
+   "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02CUDVdfJ4KPJyaDubXhehVmVguAf9Yv2LBg5Kr8wjjRNyX5birD61kLRZPFfqYHL5l"
+  ],
+  [
    "Warning against encroachments at Karimabad Chowrangi",
    "AC Gulberg visited Karimabad Chowrangi and warned shopkeepers’ associations against encroachments, roadside parking, and facilitating illegal patharas, directing strict compliance with zero-tolerance enforcement.",
    "Dec 2026",
