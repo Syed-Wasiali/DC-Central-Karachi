@@ -2,6 +2,239 @@
 window.DC_FB_PAGE = "https://www.facebook.com/deputycommissionerCentral";
 window.DC_FB_NEWS = [
  {
+  "title": "AC Gulberg meets Residents’ Association of Block 14, Gulberg",
+  "text": "AC Gulberg conducted meeting with Residents’ Association, Block 14, Gulberg.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-1-1.jpg",
+   "images/fb-news/20261222-1-2.jpg",
+   "images/fb-news/20261222-1-3.jpg",
+   "images/fb-news/20261222-1-4.jpg",
+   "images/fb-news/20261222-1-5.jpg",
+   "images/fb-news/20261222-1-6.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0WBEGS1MuyiRDReT7HkHobnMConxJnWNziKx6egqEvS72h5vWo76SG3atLZk7pgd5l"
+ },
+ {
+  "title": "District administration visits family of Ms. Yussra to express solidarity",
+  "text": "On the directives of DC Central, the district administration visited the family of Ms. Yussra to express solidarity and convey heartfelt sympathies following the unfortunate incident. The family was assured of the administration’s support, and the matter of stray dogs in the area will be taken up with the relevant authorities to ensure appropriate measures for public safety and prevent the recurrence of such incidents.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-2-1.jpg",
+   "images/fb-news/20261222-2-2.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0wXxkfLNpL5EVAKEM85YHWWXMxeuhW7CZuDCnQWAR9fYYxvckNmEpz8ZJnsoLAzBul"
+ },
+ {
+  "title": "Anti-encroachment drive and road clearance at Karimabad Chowrangi under AC Gulberg",
+  "text": "Under the supervision of AC Gulberg, Anti Encroachment drive and Road Clearance carried out at Karimabad Chowrangi",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-3-1.jpg",
+   "images/fb-news/20261222-3-2.jpg",
+   "images/fb-news/20261222-3-3.jpg",
+   "images/fb-news/20261222-3-4.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid08vaJiVfhU91vZwGgBg4wEEA6oksBJzNJXUTxG6AQRNe7dBJRWwu4QsGELivhQK2Hl"
+ },
+ {
+  "title": "Anti-encroachment drive carried out in Sector-5G, New Karachi",
+  "text": "Anti Encroachment drive was carried out in sector-5G New Karachi",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-4-1.jpg",
+   "images/fb-news/20261222-4-2.jpg",
+   "images/fb-news/20261222-4-3.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0EDnNYbjiyVFE87Cy1CyqDd3g4nHLVDPgxgC7VoFgwTgZtxwQYYbaegeNGAEtD7STl"
+ },
+ {
+  "title": "Crackdown continues against illegal constructions in District Central by SBCA (21/12/2026)",
+  "text": "Crackdown continues against illegal constructions in District Central by SBCA\nDated: 21/12/2026\n1. Plot # 2C, 3/3, Nazimabad, 4th Floor\n2. Plot # 1F, 4/1, Nazimabad no. 1, 5th Floor\n3. Plot # 15/3, 2J, Nazimabad, 4th Floor\n4. Plot # 9/4, Block-2C, Nazimabad no. 2",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-5-1.jpg",
+   "images/fb-news/20261222-5-2.jpg",
+   "images/fb-news/20261222-5-3.jpg",
+   "images/fb-news/20261222-5-4.jpg",
+   "images/fb-news/20261222-5-5.jpg",
+   "images/fb-news/20261222-5-6.jpg",
+   "images/fb-news/20261222-5-7.jpg",
+   "images/fb-news/20261222-5-8.jpg",
+   "images/fb-news/20261222-5-9.jpg",
+   "images/fb-news/20261222-5-10.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02NNDyetBVq3jqyPkUwsdETeVx3nQzsF1KBU3MgqrYTDEn1LbPhxeSLheLuqFQZncKl"
+ },
+ {
+  "title": "DC Central attends General Body Meeting of Residents Welfare Association, Nazimabad No. 4",
+  "text": "Deputy Commissioner Karachi Central attended the General Body Meeting of the Residents Welfare Association, Nazimabad No. 4, along with officials from Sindh Police, Sindh Solid Waste Management Board (SSWMB), Karachi Water & Sewerage Corporation (KW&SC), and Town Municipal Corporation (TMC). Deputy Commissioner appreciated the Residents Welfare Association for playing an active role in bridging the gap between residents and the district administration and acknowledged its efforts in facilitating coordination and addressing public concerns. He also reaffirmed the district administration's commitment to working closely with the association and relevant departments for the resolution of residents issues.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-6-1.jpg",
+   "images/fb-news/20261222-6-2.jpg",
+   "images/fb-news/20261222-6-3.jpg",
+   "images/fb-news/20261222-6-4.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0j6dTEiMQSyu53Xp3MvVdTuM5zwDesJ4AtZnx7PaKHUgE5BKb1QijLcZTm35AtEGwl"
+ },
+ {
+  "title": "Khuli Kacheri held by DC Central with residents associations of District Central",
+  "text": "A Khuli Kacheri was held by Deputy Commissioner Karachi Central, with residents associations from various blocks of District Central. Key issues regarding the security initiative, solid waste management, water and sewerage, encroachments, and illegal constructions were discussed, with a focus on addressing residents concerns and improving civic facilities through coordinated efforts.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-7-1.jpg",
+   "images/fb-news/20261222-7-2.jpg",
+   "images/fb-news/20261222-7-3.jpg",
+   "images/fb-news/20261222-7-4.jpg",
+   "images/fb-news/20261222-7-5.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02FUjYnm11hDDvRbcvLbPBjDDifmDN8LqCTFXqsZK7F2sAwp5N5kEvLuhd7XFhk5kYl"
+ },
+ {
+  "title": "DC Central, ACs and Polio Team conduct field visits on final day of December NID campaign",
+  "text": "DC Central along with Assistant Commissioners and the Polio Team, conducted field visits on the final day of the December NID campaign, focusing on coverage of refusal and ensuring every child is vaccinated.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-8-1.jpg",
+   "images/fb-news/20261222-8-2.jpg",
+   "images/fb-news/20261222-8-3.jpg",
+   "images/fb-news/20261222-8-4.jpg",
+   "images/fb-news/20261222-8-5.jpg",
+   "images/fb-news/20261222-8-6.jpg",
+   "images/fb-news/20261222-8-7.jpg",
+   "images/fb-news/20261222-8-8.jpg",
+   "images/fb-news/20261222-8-9.jpg",
+   "images/fb-news/20261222-8-10.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid03395ZoTKif2MPQ5dLXVn3f8MYgTZDY2QkEKfRUjA8ekvSjMnRJBddxyJeMovedbFil"
+ },
+ {
+  "title": "Anti-encroachment drive in Block A, North Nazimabad with TMC North Nazimabad",
+  "text": "Anti-encroachment drive were carried out in Block A, North Nazimabad, with the support of TMC North Nazimabad, as part of ongoing efforts to improve the civic environment.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-9-1.jpg",
+   "images/fb-news/20261222-9-2.jpg",
+   "images/fb-news/20261222-9-3.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02MFTq5wGF9Hn4c8Zt3r9o5y8vPJMCU541fiRzBYt6pTNitpEjL7fmML9ogVN6P53pl"
+ },
+ {
+  "title": "AC Nazimabad inspects Mallick Medical Centre; vaccination room and NICU sealed",
+  "text": "AC Nazimabad conducted an inspection at Mallick Medical Centre, during which polio markers and vaccine were recovered. The vaccination room and NICU were sealed through the Sindh Healthcare Commission (SHC), and one individual was arrested for further legal proceedings.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-10-1.jpg",
+   "images/fb-news/20261222-10-2.jpg",
+   "images/fb-news/20261222-10-3.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0X8i1Tj8KkMtJntAmnwbzcgEaqEjeEMEr21JMWH9ASPYZG5eJFwSnohF7qDbSwnoxl"
+ },
+ {
+  "title": "DC Central inaugurates Computer Lab at Mujeeb-un-Nisa School, New Karachi",
+  "text": "Deputy Commissioner Central, Mr. Taha Saleem, inaugurated a newly established Computer Lab at Mujeeb-un-Nisa School, New Karachi, in collaboration with Momina & Duraid Foundation. This initiative opens new doors to digital learning, empowering students with the skills and opportunities to thrive in a technology-driven world.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-11-1.jpg",
+   "images/fb-news/20261222-11-2.jpg",
+   "images/fb-news/20261222-11-3.jpg",
+   "images/fb-news/20261222-11-4.jpg",
+   "images/fb-news/20261222-11-5.jpg",
+   "images/fb-news/20261222-11-6.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02cFsJ3CW2FZoL7AgRwyFp5skM4hs11pbAJTGT7UWbTXCMJoWV9Dh1FkUgHs3XqYTZl"
+ },
+ {
+  "title": "DROC meeting held with Chief Monitoring Officer on issues faced by schools",
+  "text": "A DROC meeting was held with the Chief Monitoring Officer to address issues faced by schools and ensure the smooth delivery of educational services.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-12-1.jpg",
+   "images/fb-news/20261222-12-2.jpg",
+   "images/fb-news/20261222-12-3.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid028QKemu4s3CibJsmEa4cojCHSNVsJZqwysJMtwZ1WyGhwghiHHUXDzQ2HyqmGXNSxl"
+ },
+ {
+  "title": "AC North Nazimabad attends result ceremony at Govt Girls Hyderi Lower Secondary School",
+  "text": "AC North Nazimabad attended the result announcement ceremony at Government Girls Hyderi Lower Secondary School, Arafat Town, and appreciated the efforts of students and teachers.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-13-1.jpg",
+   "images/fb-news/20261222-13-2.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0DRNKRELQaNj6eTDXmrVGWexQbYWgjfGSuYAj84Pma552jzrri2JuRfprcd4xF9GHl"
+ },
+ {
+  "title": "AC Gulberg warns Karimabad Chowrangi shopkeepers against encroachments and patharas",
+  "text": "AC Gulberg visited Karimabad Chowrangi and warned shopkeepers’ associations against encroachments, roadside parking, and facilitating illegal patharas, directing strict compliance with zero-tolerance enforcement.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-14-1.jpg",
+   "images/fb-news/20261222-14-2.jpg",
+   "images/fb-news/20261222-14-3.jpg",
+   "images/fb-news/20261222-14-4.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0UjaFmXbT1NtXdJu8wSF6nmdo6AiCzVuqgSD614dRmSyBKRaQJcJwrRBr6eGScFJHl"
+ },
+ {
+  "title": "Anti-encroachment drive at UC 4 to widen road before paving",
+  "text": "Anti-Encroachment drive was conducted at UC 4. Illegal shops were removed to widen the road before the commencement of paving of road.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-15-1.jpg",
+   "images/fb-news/20261222-15-2.jpg",
+   "images/fb-news/20261222-15-3.jpg",
+   "images/fb-news/20261222-15-4.jpg",
+   "images/fb-news/20261222-15-5.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0pvdm1yFskjCctkNwFcQmhCjGRLN6obE9RYQJFdTuxEEmp88Mc8HGD7QTxETc19sql"
+ },
+ {
+  "title": "DC Central chairs evening review meeting on progress of polio campaign",
+  "text": "DC Central chaired the evening review meeting to assess the progress of the ongoing polio campaign, review field performance, and address operational challenges, with a focus on missed children and refusal conversion to ensure every child is reached and vaccinated.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-16-1.jpg",
+   "images/fb-news/20261222-16-2.jpg",
+   "images/fb-news/20261222-16-3.jpg",
+   "images/fb-news/20261222-16-4.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid034UcpA7YbxU1qGeKV2CGNv2ezv9dKrPaK3xfXLYuRPwAfFUDJjMywj1j9YGmUegXcl"
+ },
+ {
+  "title": "Farewell ceremony held in honour of retiring official",
+  "text": "A farewell ceremony was held in honour of the retiring official, acknowledging his dedicated service, valuable contributions, and commitment to public service. The occasion was marked by appreciation, respect, and best wishes for a happy and fulfilling retired life.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-17-1.jpg",
+   "images/fb-news/20261222-17-2.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02mzA1Z9aRJ5yLC6XhJq1DzXTgnE52u8WEKnVgUmvwoPNU3qbzBvqY9iY5pfBJB7Tvl"
+ },
+ {
+  "title": "Meeting with Christian Community on arrangements for upcoming Christmas",
+  "text": "Meeting was conducted with Christian Community regarding smooth arrangements of upcoming Christmas.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-18-1.jpg",
+   "images/fb-news/20261222-18-2.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02YAmkXyLCvNKVRWXPXQJwbctvwCN47LqkL2DiHhpGxit8Rnpj4xhDtL77AbRQvSGNl"
+ },
+ {
+  "title": "Traffic awareness session for students of Jinnah Government College by AC Nazimabad",
+  "text": "AC Nazimabad in collaboration with Traffic Police, organised a traffic awareness session for students of Jinnah Government College. DC Central attended as the Chief Guest, while TMC officials participated as distinguished guests. The session aimed to promote traffic awareness and responsible road behaviour among students.",
+  "date": "December 2026",
+  "photos": [
+   "images/fb-news/20261222-19-1.jpg",
+   "images/fb-news/20261222-19-2.jpg",
+   "images/fb-news/20261222-19-3.jpg"
+  ],
+  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0qxvEKqsUDFFAEoRWyXiB8p7XjhrPyHapdQ8hU8fcsRvDLMueDueEESC3avgY34NMl"
+ },
+ {
   "title": "AC New Karachi establishes computer lab at Mujeeb un Nisa School",
   "text": "Assistant Commissioner New Karachi established a computer lab at Mujeeb un nisa school, providing students with opportunities to learn, explore, and grow in the world of technology. Building digital skills, empowering young minds, and shaping tomorrow!",
   "date": "December 2026",
@@ -275,246 +508,5 @@ window.DC_FB_NEWS = [
    "images/fb-news/20261215-9-4.jpg"
   ],
   "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02PKhVmVC13ZzPRbW9TiN7wrLj1z24Y2wfjgLmQzXN2UAomQE1XFxYW6SMFpwPiGYMl"
- },
- {
-  "title": "Nine families evacuated as SBCA seals building and FIR registered against owner",
-  "text": "Nine families from the adjoining building were safely evacuated as a precautionary measure. SBCA subsequently sealed the building and project office, while an FIR was registered against the owner for alleged criminal negligence.",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-10-1.jpg",
-   "images/fb-news/20261215-10-2.jpg",
-   "images/fb-news/20261215-10-3.jpg",
-   "images/fb-news/20261215-10-4.jpg",
-   "images/fb-news/20261215-10-5.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02HtQhcPGeqqfDxkmM9WRYiVaH4vBYuw2o4erH2Mg3HXemLmtbqVdUYbqvQ5T9mW7fl"
- },
- {
-  "title": "December 2026 NID Polio Campaign inaugurated across District Central",
-  "text": "December 2026 - NID Polio Campaign was inaugurated across District Central at various locations throughout the district. The campaign aims to ensure that every child receives polio drops and Vitamin A supplements through coordinated efforts and community participation.",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-11-1.jpg",
-   "images/fb-news/20261215-11-2.jpg",
-   "images/fb-news/20261215-11-3.jpg",
-   "images/fb-news/20261215-11-4.jpg",
-   "images/fb-news/20261215-11-5.jpg",
-   "images/fb-news/20261215-11-6.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02Au8Y2HT1fHpedWk9irDyLnb6zTKSHkZuqkNrWkbxowQC8opi4zTAtV17iQat9ZaZl"
- },
- {
-  "title": "MC Gulberg leads late-night anti-encroachment drive at Kareemabad and Shahrae Pakistan",
-  "text": "MC Gulberg led a late night Anti-encroachment drive at Kareemabad, water pump, tahir villa and Shahrae Pakistan. Encroachments were removed and on repeated violation, shops have been sealed.",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-12-1.jpg",
-   "images/fb-news/20261215-12-2.jpg",
-   "images/fb-news/20261215-12-3.jpg",
-   "images/fb-news/20261215-12-4.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02KRk4kAeJFT7wfghba1tzo8ok22tkWtdfYd9rggZ4Y3W3uqi11UPj7R6irhFKJCQFl"
- },
- {
-  "title": "DC Central inaugurates December 2026 NID Polio Campaign at JDC House of Education",
-  "text": "DC Central inaugurated December 2026 NID Polio Campaign at JDC House of Education, reaffirming the district’s commitment to protecting every child against polio through coordinated efforts and community engagement.",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-13-1.jpg",
-   "images/fb-news/20261215-13-2.jpg",
-   "images/fb-news/20261215-13-3.jpg",
-   "images/fb-news/20261215-13-4.jpg",
-   "images/fb-news/20261215-13-5.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02uPTUSigaAGCEQad1ki8cPPeoMXj5Ajcfx6sFTP8cMwBerBxcxTGSF2pF1yVcjM3il"
- },
- {
-  "title": "CDC Atlanta delegation visits DC Office to review Polio Campaign preparations",
-  "text": "A CDC Atlanta delegation, accompanied by the Provincial EOC team, visited the DC Office, District Central, to review preparations for the December NID Polio Campaign and appreciated the district’s efforts towards polio eradication.",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-14-1.jpg",
-   "images/fb-news/20261215-14-2.jpg",
-   "images/fb-news/20261215-14-3.jpg",
-   "images/fb-news/20261215-14-4.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0Vx7ti6krLUcqzCECtb9yKpJKrN13f6sU6zq631BbfrrNEjhWKFM6XiUBTbZgu2zol"
- },
- {
-  "title": "SBCA crackdown on illegal constructions in North Nazimabad and Nazimabad (11 December)",
-  "text": "Crackdown continues against illegal constructions in District Central by SBCA \nDated: 11/12/2026\n1. Plot # A-661, Block-L, North Nazimabad, 2nd floor \n2. Plot # A-236, Block-J, North Nazimabad, (RO Plant - Sealed)\n3. Plot # 1G, 9/11, Nazimabad no. 1, 4th Floor",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-15-1.jpg",
-   "images/fb-news/20261215-15-2.jpg",
-   "images/fb-news/20261215-15-3.jpg",
-   "images/fb-news/20261215-15-4.jpg",
-   "images/fb-news/20261215-15-5.jpg",
-   "images/fb-news/20261215-15-6.jpg",
-   "images/fb-news/20261215-15-7.jpg",
-   "images/fb-news/20261215-15-8.jpg",
-   "images/fb-news/20261215-15-9.jpg",
-   "images/fb-news/20261215-15-10.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02rc3XDwYaC54JbpcNWjoeQEojGhynuN3gR6AGVewsrooa4EHDw9wa1vbXjrWQvuCFl"
- },
- {
-  "title": "DC Central attends All Karachi Tajir Alliance dinner recognising CPK's efforts",
-  "text": "On 10-12-2026, DC Central attended get together dinner organised by All Karachi Tajir Alliance in recognition of the efforts of CPK. We do believe active participation of citizens in liaison with Government is the key to good governance and progress.",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-16-1.jpg",
-   "images/fb-news/20261215-16-2.jpg",
-   "images/fb-news/20261215-16-3.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02K1VsmB6L9cZNBoba83CUUGni12H4YiWvV5Cc6Es1wGbMGF1wDxHGus1c78pU64xnl"
- },
- {
-  "title": "DC Central presents appreciation certificates to SHOs for Polio Campaign work",
-  "text": "DC Central presented appreciation certificates to SHOs of District Central in recognition of their outstanding performance and dedicated efforts during the Polio Campaign, acknowledging their valuable contribution to the campaign’s implementation across the district.",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-17-1.jpg",
-   "images/fb-news/20261215-17-2.jpg",
-   "images/fb-news/20261215-17-3.jpg",
-   "images/fb-news/20261215-17-4.jpg",
-   "images/fb-news/20261215-17-5.jpg",
-   "images/fb-news/20261215-17-6.jpg",
-   "images/fb-news/20261215-17-7.jpg",
-   "images/fb-news/20261215-17-8.jpg",
-   "images/fb-news/20261215-17-9.jpg",
-   "images/fb-news/20261215-17-10.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid08P1TJLWiw9GSi3cZfwDtkPT6TB6tYm64AiZAiPJVHn3KZmNEtUHMM76b4WRXzmbpl"
- },
- {
-  "title": "AC Nazimabad meets residents of Nazimabad No. 3 on civic and security concerns",
-  "text": "AC Nazimabad held a meeting with residents of Nazimabad No. 3 and relevant officials to address civic and security concerns, strengthen community policing, and promote effective coordination between residents and the district administration.",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-18-1.jpg",
-   "images/fb-news/20261215-18-2.jpg",
-   "images/fb-news/20261215-18-3.jpg",
-   "images/fb-news/20261215-18-4.jpg",
-   "images/fb-news/20261215-18-5.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0LJRDGfNzHUbd3kqMCsmgpxdnXdEcBukxn4B2djr4Rb4pxa6X5XugNYtnfC2NCHeLl"
- },
- {
-  "title": "DC Central meets district doctors on strategy to cover sick refusals",
-  "text": "DC Central met all the doctors of the District, finalising the strategy to cover sick refusals for the upcoming campaign.",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-19-1.jpg",
-   "images/fb-news/20261215-19-2.jpg",
-   "images/fb-news/20261215-19-3.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02jbZgRcRQoLARs52Hv3RoB4pQzu7kFu5rqtVndAFsgD1Nth2armom6td9F4XN4ezQl"
- },
- {
-  "title": "DC Central reviews ongoing KMC and TMC development projects",
-  "text": "DC Central chaired a meeting to review ongoing KMC and TMC development projects, assess progress, address challenges, and ensure timely completion through effective coordination.",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-20-1.jpg",
-   "images/fb-news/20261215-20-2.jpg",
-   "images/fb-news/20261215-20-3.jpg",
-   "images/fb-news/20261215-20-4.jpg",
-   "images/fb-news/20261215-20-5.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0QYFSXdeaCiLF8vXAgBPYnBDCDYN1GhfLdzWTUENomD3gdBh3RwbDgz6iJkRR6A4xl"
- },
- {
-  "title": "AC North Nazimabad meets UC Chairmen and Secretaries on NID Polio Campaign",
-  "text": "AC North Nazimabad presided over a meeting with UC Chairmans and Secretaries regarding upcoming Polio campaign NID December 12 to 18, 2026",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-21-1.jpg",
-   "images/fb-news/20261215-21-2.jpg",
-   "images/fb-news/20261215-21-3.jpg",
-   "images/fb-news/20261215-21-4.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid022aCmG61cQwTpe7aUZnGMq87E64xaEJFQqAwvQR6vi86hKe3p1oYgfWLMPDftgFxYl"
- },
- {
-  "title": "AC North Nazimabad conducts anti-encroachment drive at Block-M",
-  "text": "Anti Encroachment drive was carried by AC North Nazimabad with the assistance of TMC North Nazimabad at Block-M.",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-22-1.jpg",
-   "images/fb-news/20261215-22-2.jpg",
-   "images/fb-news/20261215-22-3.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0HSxttPKKxqGC6drs8xHphy4Pu6pS8j6HM1n49Yu249DXDLBrhi1tBhY7UuHx1T9nl"
- },
- {
-  "title": "AC Liaquatabad carries out price inspection at Dak Khana",
-  "text": "AC Liaqutabad carried out price inspection at Dak Khana",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-23-1.jpg",
-   "images/fb-news/20261215-23-2.jpg",
-   "images/fb-news/20261215-23-3.jpg",
-   "images/fb-news/20261215-23-4.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02JRXwi9NRRd9qJQUbQ6pVuVvtyNwFqFEzTZwpLaf9tuCnvjajtXc8c63GpeDZd7WQl"
- },
- {
-  "title": "Anti-encroachment drive from Teen Hatti bridge to Dak Khana stop, Liaquatabad",
-  "text": "AC Liaqutabad alongwith Municipal Commissioner Liaqutabad conducted Anti-encroachment drive from teen hatti bridge to Dak Khana stop",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-24-1.jpg",
-   "images/fb-news/20261215-24-2.jpg",
-   "images/fb-news/20261215-24-3.jpg",
-   "images/fb-news/20261215-24-4.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0bYoRndapP7caaJP88cbRViAzAMQJUDJX7B6UBsv7nuFvRsPExcgwsYc1zbbV3Bj8l"
- },
- {
-  "title": "AC New Karachi holds coordination meeting for upcoming Polio Campaign",
-  "text": "AC New Karachi held coordination meeting for upcoming Polio Campaign",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-25-1.jpg",
-   "images/fb-news/20261215-25-2.jpg",
-   "images/fb-news/20261215-25-3.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0EXUEmqy78hPUiphWzd2Fvhzkqw6hw7dXXD9v7wasZZ3icThjsZntMYWg49XD94XEl"
- },
- {
-  "title": "DC Central chairs meeting on preparations for upcoming Polio Campaign",
-  "text": "DC Central chaired a meeting to review preparations and ensure effective coordination for the upcoming Polio Campaign.",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-26-1.jpg",
-   "images/fb-news/20261215-26-2.jpg",
-   "images/fb-news/20261215-26-3.jpg",
-   "images/fb-news/20261215-26-4.jpg",
-   "images/fb-news/20261215-26-5.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02nsb8pTdXw8W1rgRnz6QBCNnzzEHoKnArUYbTp5xHu5wXKV5LsfeQbUnHjteAwnWl"
- },
- {
-  "title": "AC Nazimabad meets Residents Association of Nazimabad No. 5 on civic issues",
-  "text": "Assistant Commissioner Nazimabad held a meeting with the Residents Association of Nazimabad No. 5, attended by the Municipal Commissioner, SHO, XEN Water Board, and a representative of the Sindh Solid Waste Management Board. The meeting focused on addressing residents civic issues through prompt coordination and effective action, along with strengthening the ongoing security initiative to ensure a safer, cleaner, and better-managed neighbourhood. All relevant departments were urged to work collaboratively for the timely resolution of public grievances.",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261215-27-1.jpg",
-   "images/fb-news/20261215-27-2.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid02jEABPtVaqiisdfVX74VkccdpeFkK8BWoSKAtqVvcYeQpw8PNy3rkVxnA6xTBmEaMl"
- },
- {
-  "title": "MC Gulberg leads anti-encroachment drive at Hussainabad, Azizabad and Khatam-e-Nabuwwat Chowk",
-  "text": "MC Gulberg led Anti-encroachment drive at Hussainabad, Azizabad and Khatam e nubawat chowk",
-  "date": "December 2026",
-  "photos": [
-   "images/fb-news/20261209-1-1.jpg",
-   "images/fb-news/20261209-1-2.jpg",
-   "images/fb-news/20261209-1-3.jpg",
-   "images/fb-news/20261209-1-4.jpg"
-  ],
-  "link": "https://www.facebook.com/deputycommissionerCentral/posts/pfbid0Dx3q2RBU1wws8RyfJitzU62hWQKujY7s2cp2V8BnadVPN7ZZVjXpXZMnPG585pM6l"
  }
 ];
